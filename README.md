@@ -65,3 +65,12 @@ Python 3.12.16, zstandard 0.25.0. Six deterministic synthetic files and four com
 Across all ten files, zero, one and two snapshots used 63,465, 34,585 and 27,687 logical transitions; two slots reduced counted transitions by 56.4% versus zero. Search wall times were 14.20, 8.05, and 7.07 seconds; the direct exhaustive control took 4.75 seconds. These are single-run timings.
 
 Nodus beats the best standard baseline on five intentionally structured synthetic inputs, ties one real source file, and does not beat the best standard baseline on the other four files. It does not beat direct enumeration at full coverage. The data do not establish a general compression or search-speed advantage. See [results.json](results.json) for individual archives, candidate coverage, stage histories, input hashes, and operation counts.
+
+## ND02: mixed predictors and real files
+
+[Real-file benchmark and reproducibility guide](REAL-FILES.md). The second prototype jointly selects three block predictors and one shared residual encoder. It includes byte-exact tests on public audio and video, source/text, PDF and images, as well as strong direct and greedy controls.
+
+```sh
+python mixed.py compress input.bin output.nd --slots 2 --stage 16
+python mixed.py decompress output.nd restored.bin
+```

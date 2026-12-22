@@ -1,0 +1,2814 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "zstandard": "0.25.0",
+  "rows": [
+    {
+      "type": "text",
+      "name": "GPL-3.txt",
+      "source": "GNU GPL v3 text, Debian common-licenses",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "baseline": {
+        "gzip": {
+          "bytes": 12130,
+          "seconds": 0.0013341210000135106
+        },
+        "bzip2": {
+          "bytes": 10706,
+          "seconds": 0.002555821999976615
+        },
+        "xz": {
+          "bytes": 12200,
+          "seconds": 0.0025458869999965827
+        },
+        "zstd": {
+          "bytes": 12616,
+          "seconds": 0.0003484680000838125
+        }
+      },
+      "whole_restricted": {
+        "bytes": 12131,
+        "mode": "identity/1/deflate",
+        "seconds": 0.004909777999955622,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 10715,
+        "mode": "periodic/3/bzip2",
+        "seconds": 1.470068668999943,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 12130,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.005094340000027842,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 12130,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.005618920000074468,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 12130,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.06566462000000683,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 12130,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 5848,
+          "chunks": 1588,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.07626999599995088,
+          "history": [
+            [
+              0,
+              35162,
+              0,
+              0
+            ],
+            [
+              1,
+              35162,
+              0,
+              2
+            ],
+            [
+              2,
+              35162,
+              0,
+              4
+            ],
+            [
+              3,
+              35162,
+              0,
+              12
+            ],
+            [
+              4,
+              35162,
+              0,
+              24
+            ],
+            [
+              5,
+              35162,
+              0,
+              56
+            ],
+            [
+              6,
+              35162,
+              0,
+              88
+            ],
+            [
+              7,
+              35162,
+              0,
+              184
+            ],
+            [
+              8,
+              35162,
+              0,
+              408
+            ],
+            [
+              9,
+              35162,
+              0,
+              920
+            ],
+            [
+              10,
+              35162,
+              0,
+              1496
+            ],
+            [
+              11,
+              35162,
+              0,
+              2776
+            ],
+            [
+              12,
+              12130,
+              256,
+              5848
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 12130,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 2308,
+          "chunks": 540,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 35242304,
+          "peak": 58581,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.06879257499997493,
+          "history": [
+            [
+              0,
+              35162,
+              0,
+              0
+            ],
+            [
+              1,
+              35162,
+              0,
+              2
+            ],
+            [
+              2,
+              35162,
+              0,
+              12
+            ],
+            [
+              3,
+              35162,
+              0,
+              32
+            ],
+            [
+              4,
+              35162,
+              0,
+              68
+            ],
+            [
+              5,
+              35162,
+              0,
+              164
+            ],
+            [
+              6,
+              35162,
+              0,
+              260
+            ],
+            [
+              7,
+              35162,
+              0,
+              548
+            ],
+            [
+              8,
+              35162,
+              0,
+              1028
+            ],
+            [
+              9,
+              12130,
+              256,
+              2308
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "text",
+      "name": "csv.py",
+      "source": "Python standard library",
+      "bytes": 17132,
+      "sha256": "2fd2a39ec59a5cbcd71596a93205001e593c65dc2ca3bef6028f148372028a88",
+      "baseline": {
+        "gzip": {
+          "bytes": 5037,
+          "seconds": 0.0003992019999259355
+        },
+        "bzip2": {
+          "bytes": 4869,
+          "seconds": 0.001350044999981037
+        },
+        "xz": {
+          "bytes": 5224,
+          "seconds": 0.0013783279999870501
+        },
+        "zstd": {
+          "bytes": 5406,
+          "seconds": 0.00012363600001208397
+        }
+      },
+      "whole_restricted": {
+        "bytes": 5038,
+        "mode": "identity/1/deflate",
+        "seconds": 0.0017979699999841614,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 4882,
+        "mode": "identity/1/bzip2",
+        "seconds": 0.7330424530000528,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 5037,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.001989948999948865,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 5037,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.0023922059999677003,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 5037,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.024235843000042223,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 5037,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 5848,
+          "chunks": 1588,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.03525468099996942,
+          "history": [
+            [
+              0,
+              17145,
+              0,
+              0
+            ],
+            [
+              1,
+              17145,
+              0,
+              2
+            ],
+            [
+              2,
+              17145,
+              0,
+              4
+            ],
+            [
+              3,
+              17145,
+              0,
+              12
+            ],
+            [
+              4,
+              17145,
+              0,
+              24
+            ],
+            [
+              5,
+              17145,
+              0,
+              56
+            ],
+            [
+              6,
+              17145,
+              0,
+              88
+            ],
+            [
+              7,
+              17145,
+              0,
+              184
+            ],
+            [
+              8,
+              17145,
+              0,
+              408
+            ],
+            [
+              9,
+              17145,
+              0,
+              920
+            ],
+            [
+              10,
+              17145,
+              0,
+              1496
+            ],
+            [
+              11,
+              17145,
+              0,
+              2776
+            ],
+            [
+              12,
+              5037,
+              256,
+              5848
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 5037,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 2308,
+          "chunks": 540,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 17177424,
+          "peak": 28553,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.032366457999955855,
+          "history": [
+            [
+              0,
+              17145,
+              0,
+              0
+            ],
+            [
+              1,
+              17145,
+              0,
+              2
+            ],
+            [
+              2,
+              17145,
+              0,
+              12
+            ],
+            [
+              3,
+              17145,
+              0,
+              32
+            ],
+            [
+              4,
+              17145,
+              0,
+              68
+            ],
+            [
+              5,
+              17145,
+              0,
+              164
+            ],
+            [
+              6,
+              17145,
+              0,
+              260
+            ],
+            [
+              7,
+              17145,
+              0,
+              548
+            ],
+            [
+              8,
+              17145,
+              0,
+              1028
+            ],
+            [
+              9,
+              5037,
+              256,
+              2308
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "tabular",
+      "name": "Stocks.csv",
+      "source": "matplotlib sample_data",
+      "bytes": 67924,
+      "sha256": "ef6f3bf1a64d5c6c5de702ef154c3fae78fe9df83882ab6bb9c6638bec3cdf47",
+      "baseline": {
+        "gzip": {
+          "bytes": 27157,
+          "seconds": 0.0029022340000892655
+        },
+        "bzip2": {
+          "bytes": 24306,
+          "seconds": 0.004302475000031336
+        },
+        "xz": {
+          "bytes": 26480,
+          "seconds": 0.0041880429999991975
+        },
+        "zstd": {
+          "bytes": 25811,
+          "seconds": 0.00035006699999939883
+        }
+      },
+      "whole_restricted": {
+        "bytes": 25824,
+        "mode": "identity/1/zstd",
+        "seconds": 0.010568540000008397,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 24319,
+        "mode": "identity/1/bzip2",
+        "seconds": 2.8842380389999107,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 25823,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.010758640999938507,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 25823,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.01212250599996878,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 25823,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.1425634940000009,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 25823,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 6900,
+          "chunks": 2976,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.16142582600002697,
+          "history": [
+            [
+              0,
+              67937,
+              0,
+              0
+            ],
+            [
+              1,
+              67937,
+              0,
+              2
+            ],
+            [
+              2,
+              67937,
+              0,
+              4
+            ],
+            [
+              3,
+              67937,
+              0,
+              12
+            ],
+            [
+              4,
+              67937,
+              0,
+              28
+            ],
+            [
+              5,
+              67937,
+              0,
+              44
+            ],
+            [
+              6,
+              67937,
+              0,
+              84
+            ],
+            [
+              7,
+              67937,
+              0,
+              212
+            ],
+            [
+              8,
+              67937,
+              0,
+              340
+            ],
+            [
+              9,
+              67937,
+              0,
+              628
+            ],
+            [
+              10,
+              67937,
+              0,
+              1396
+            ],
+            [
+              11,
+              67937,
+              0,
+              3060
+            ],
+            [
+              12,
+              25823,
+              256,
+              6900
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 25823,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 2484,
+          "chunks": 876,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 64391580,
+          "peak": 113206,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.15309194700000717,
+          "history": [
+            [
+              0,
+              67937,
+              0,
+              0
+            ],
+            [
+              1,
+              67937,
+              0,
+              2
+            ],
+            [
+              2,
+              67937,
+              0,
+              12
+            ],
+            [
+              3,
+              67937,
+              0,
+              36
+            ],
+            [
+              4,
+              67937,
+              0,
+              76
+            ],
+            [
+              5,
+              67937,
+              0,
+              156
+            ],
+            [
+              6,
+              67937,
+              0,
+              276
+            ],
+            [
+              7,
+              67937,
+              0,
+              660
+            ],
+            [
+              8,
+              67937,
+              0,
+              1172
+            ],
+            [
+              9,
+              25823,
+              256,
+              2484
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "pdf",
+      "name": "NLUS-Francis-v2.pdf",
+      "source": "https://doi.org/10.5281/zenodo.25516620",
+      "bytes": 734180,
+      "sha256": "c66b2f053a4c56430752a1e91889010e4f934fc3ed2c9c4b42309e0a33703134",
+      "baseline": {
+        "gzip": {
+          "bytes": 716478,
+          "seconds": 0.019030637000014394
+        },
+        "bzip2": {
+          "bytes": 721096,
+          "seconds": 0.06280377999996745
+        },
+        "xz": {
+          "bytes": 721048,
+          "seconds": 0.0671478169999773
+        },
+        "zstd": {
+          "bytes": 719730,
+          "seconds": 0.0012118760000703332
+        }
+      },
+      "whole_restricted": {
+        "bytes": 716479,
+        "mode": "identity/1/deflate",
+        "seconds": 0.0758987579999939,
+        "coverage": 16
+      },
+      "original_full": null,
+      "uniform": {
+        "bytes": 716478,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.08225003500001549,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 716478,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.0919292129999576,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 716478,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 1.1890555059999315,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 716478,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 26256,
+          "chunks": 22316,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 14,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 1.278798436000102,
+          "history": [
+            [
+              0,
+              734193,
+              0,
+              0
+            ],
+            [
+              1,
+              734193,
+              0,
+              2
+            ],
+            [
+              2,
+              734193,
+              0,
+              4
+            ],
+            [
+              3,
+              734193,
+              0,
+              12
+            ],
+            [
+              4,
+              734193,
+              0,
+              28
+            ],
+            [
+              5,
+              734193,
+              0,
+              60
+            ],
+            [
+              6,
+              734193,
+              0,
+              124
+            ],
+            [
+              7,
+              734193,
+              0,
+              192
+            ],
+            [
+              8,
+              734193,
+              0,
+              336
+            ],
+            [
+              9,
+              734193,
+              0,
+              848
+            ],
+            [
+              10,
+              734193,
+              0,
+              1392
+            ],
+            [
+              11,
+              734193,
+              0,
+              2512
+            ],
+            [
+              12,
+              734193,
+              0,
+              5776
+            ],
+            [
+              13,
+              734193,
+              0,
+              12432
+            ],
+            [
+              14,
+              716478,
+              256,
+              26256
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 716478,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 5464,
+          "chunks": 4024,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 455531400,
+          "peak": 1208282,
+          "stage": 10,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 1.2002187030000186,
+          "history": [
+            [
+              0,
+              734193,
+              0,
+              0
+            ],
+            [
+              1,
+              734193,
+              0,
+              2
+            ],
+            [
+              2,
+              734193,
+              0,
+              12
+            ],
+            [
+              3,
+              734193,
+              0,
+              36
+            ],
+            [
+              4,
+              734193,
+              0,
+              84
+            ],
+            [
+              5,
+              734193,
+              0,
+              164
+            ],
+            [
+              6,
+              734193,
+              0,
+              356
+            ],
+            [
+              7,
+              734193,
+              0,
+              680
+            ],
+            [
+              8,
+              734193,
+              0,
+              1336
+            ],
+            [
+              9,
+              734193,
+              0,
+              2872
+            ],
+            [
+              10,
+              716478,
+              256,
+              5464
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "png",
+      "name": "logo2.png",
+      "source": "matplotlib sample_data",
+      "bytes": 22279,
+      "sha256": "0d7371e055decaac47cb6e809af3442e9c1ecd02f1c1e2d063d1cfee4b4a21d7",
+      "baseline": {
+        "gzip": {
+          "bytes": 22070,
+          "seconds": 0.0005552989999841884
+        },
+        "bzip2": {
+          "bytes": 22468,
+          "seconds": 0.0024315050000041083
+        },
+        "xz": {
+          "bytes": 22240,
+          "seconds": 0.0019230460000017047
+        },
+        "zstd": {
+          "bytes": 22289,
+          "seconds": 8.144299999912619e-05
+        }
+      },
+      "whole_restricted": {
+        "bytes": 22071,
+        "mode": "identity/1/deflate",
+        "seconds": 0.0022262449999743694,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 22071,
+        "mode": "identity/1/deflate",
+        "seconds": 0.9579507370000329,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 22070,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.00211508600000343,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 22078,
+        "mode": "raw+raw+delta1/deflate",
+        "seconds": 0.0023041120000470983,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 22070,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.027200668999967093,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 22070,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 5848,
+          "chunks": 1588,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.037241353999888815,
+          "history": [
+            [
+              0,
+              22292,
+              0,
+              0
+            ],
+            [
+              1,
+              22292,
+              0,
+              2
+            ],
+            [
+              2,
+              22292,
+              0,
+              4
+            ],
+            [
+              3,
+              22292,
+              0,
+              12
+            ],
+            [
+              4,
+              22292,
+              0,
+              24
+            ],
+            [
+              5,
+              22292,
+              0,
+              56
+            ],
+            [
+              6,
+              22292,
+              0,
+              88
+            ],
+            [
+              7,
+              22292,
+              0,
+              184
+            ],
+            [
+              8,
+              22292,
+              0,
+              408
+            ],
+            [
+              9,
+              22292,
+              0,
+              920
+            ],
+            [
+              10,
+              22292,
+              0,
+              1496
+            ],
+            [
+              11,
+              22292,
+              0,
+              2776
+            ],
+            [
+              12,
+              22070,
+              256,
+              5848
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 22070,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 2308,
+          "chunks": 540,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 22337984,
+          "peak": 37131,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.03259434200003852,
+          "history": [
+            [
+              0,
+              22292,
+              0,
+              0
+            ],
+            [
+              1,
+              22292,
+              0,
+              2
+            ],
+            [
+              2,
+              22292,
+              0,
+              12
+            ],
+            [
+              3,
+              22292,
+              0,
+              32
+            ],
+            [
+              4,
+              22292,
+              0,
+              68
+            ],
+            [
+              5,
+              22292,
+              0,
+              164
+            ],
+            [
+              6,
+              22292,
+              0,
+              260
+            ],
+            [
+              7,
+              22292,
+              0,
+              548
+            ],
+            [
+              8,
+              22292,
+              0,
+              1028
+            ],
+            [
+              9,
+              22070,
+              256,
+              2308
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "jpeg",
+      "name": "grace_hopper.jpg",
+      "source": "matplotlib sample_data (US Navy portrait)",
+      "bytes": 61306,
+      "sha256": "a8ca6d734765703b09728ab47fe59f473d93ae3967fc24c7c0288c3c7adb7130",
+      "baseline": {
+        "gzip": {
+          "bytes": 61168,
+          "seconds": 0.0013571109999475084
+        },
+        "bzip2": {
+          "bytes": 61503,
+          "seconds": 0.004914677999977357
+        },
+        "xz": {
+          "bytes": 61372,
+          "seconds": 0.00520245299992439
+        },
+        "zstd": {
+          "bytes": 61316,
+          "seconds": 0.00011478399994757638
+        }
+      },
+      "whole_restricted": {
+        "bytes": 61169,
+        "mode": "identity/1/deflate",
+        "seconds": 0.005385958999909235,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 61169,
+        "mode": "identity/1/deflate",
+        "seconds": 2.5256543789998886,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 61168,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.005927318999965792,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 61168,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.005946927000081814,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 61168,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.07754219100002047,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 61168,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 6900,
+          "chunks": 2976,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.09264885300001424,
+          "history": [
+            [
+              0,
+              61319,
+              0,
+              0
+            ],
+            [
+              1,
+              61319,
+              0,
+              2
+            ],
+            [
+              2,
+              61319,
+              0,
+              4
+            ],
+            [
+              3,
+              61319,
+              0,
+              12
+            ],
+            [
+              4,
+              61319,
+              0,
+              28
+            ],
+            [
+              5,
+              61319,
+              0,
+              44
+            ],
+            [
+              6,
+              61319,
+              0,
+              84
+            ],
+            [
+              7,
+              61319,
+              0,
+              212
+            ],
+            [
+              8,
+              61319,
+              0,
+              340
+            ],
+            [
+              9,
+              61319,
+              0,
+              628
+            ],
+            [
+              10,
+              61319,
+              0,
+              1396
+            ],
+            [
+              11,
+              61319,
+              0,
+              3060
+            ],
+            [
+              12,
+              61168,
+              256,
+              6900
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 61168,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 2484,
+          "chunks": 876,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 58117716,
+          "peak": 102176,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.0873116159999654,
+          "history": [
+            [
+              0,
+              61319,
+              0,
+              0
+            ],
+            [
+              1,
+              61319,
+              0,
+              2
+            ],
+            [
+              2,
+              61319,
+              0,
+              12
+            ],
+            [
+              3,
+              61319,
+              0,
+              36
+            ],
+            [
+              4,
+              61319,
+              0,
+              76
+            ],
+            [
+              5,
+              61319,
+              0,
+              156
+            ],
+            [
+              6,
+              61319,
+              0,
+              276
+            ],
+            [
+              7,
+              61319,
+              0,
+              660
+            ],
+            [
+              8,
+              61319,
+              0,
+              1172
+            ],
+            [
+              9,
+              61168,
+              256,
+              2484
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "wav-fixture",
+      "name": "scipy-test.wav",
+      "source": "SciPy wavfile test fixture",
+      "bytes": 17720,
+      "sha256": "f6a4c2be981dcf7ada79c54dd558a08073e742305fe3bc665e877d8820ec1229",
+      "baseline": {
+        "gzip": {
+          "bytes": 2831,
+          "seconds": 0.00011283099991032941
+        },
+        "bzip2": {
+          "bytes": 4431,
+          "seconds": 0.0014627510000764232
+        },
+        "xz": {
+          "bytes": 2704,
+          "seconds": 0.0004216669999550504
+        },
+        "zstd": {
+          "bytes": 2670,
+          "seconds": 5.0075999979526387e-05
+        }
+      },
+      "whole_restricted": {
+        "bytes": 2351,
+        "mode": "delta/4/deflate",
+        "seconds": 0.003359036000006199,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 2097,
+        "mode": "delta/4/xz",
+        "seconds": 0.6923512070000015,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 2375,
+        "mode": "delta4+delta4+delta4/deflate",
+        "seconds": 0.0010189119999495233,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 2375,
+        "mode": "delta4+delta4+delta4/deflate",
+        "seconds": 0.0014817420000099446,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 2375,
+        "mode": "delta4+delta4+delta4/deflate",
+        "seconds": 0.011004145000015342,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 2375,
+          "mode": "delta4+delta4+delta4/deflate",
+          "steps": 5848,
+          "chunks": 1588,
+          "encodes": 256,
+          "verified": 4,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.01932580900006542,
+          "history": [
+            [
+              0,
+              17733,
+              0,
+              0
+            ],
+            [
+              1,
+              17733,
+              0,
+              2
+            ],
+            [
+              2,
+              17733,
+              0,
+              4
+            ],
+            [
+              3,
+              17733,
+              0,
+              12
+            ],
+            [
+              4,
+              17733,
+              0,
+              24
+            ],
+            [
+              5,
+              17733,
+              0,
+              56
+            ],
+            [
+              6,
+              17733,
+              0,
+              88
+            ],
+            [
+              7,
+              17733,
+              0,
+              184
+            ],
+            [
+              8,
+              17733,
+              0,
+              408
+            ],
+            [
+              9,
+              17733,
+              0,
+              920
+            ],
+            [
+              10,
+              17733,
+              0,
+              1496
+            ],
+            [
+              11,
+              17733,
+              0,
+              2776
+            ],
+            [
+              12,
+              2375,
+              256,
+              5848
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 2375,
+          "mode": "delta4+delta4+delta4/deflate",
+          "steps": 2308,
+          "chunks": 540,
+          "encodes": 256,
+          "verified": 4,
+          "copied": 17766992,
+          "peak": 29533,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.015992514999993546,
+          "history": [
+            [
+              0,
+              17733,
+              0,
+              0
+            ],
+            [
+              1,
+              17733,
+              0,
+              2
+            ],
+            [
+              2,
+              17733,
+              0,
+              12
+            ],
+            [
+              3,
+              17733,
+              0,
+              32
+            ],
+            [
+              4,
+              17733,
+              0,
+              68
+            ],
+            [
+              5,
+              17733,
+              0,
+              164
+            ],
+            [
+              6,
+              17733,
+              0,
+              260
+            ],
+            [
+              7,
+              17733,
+              0,
+              548
+            ],
+            [
+              8,
+              17733,
+              0,
+              1028
+            ],
+            [
+              9,
+              2375,
+              256,
+              2308
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "ogg",
+      "name": "Shorebirds.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shorebirds.ogg",
+      "bytes": 89152,
+      "sha256": "04a3313fd7b769e22e62fbbf7a6de8c1518b7d11e061d2d1d761d0f5185c6b93",
+      "baseline": {
+        "gzip": {
+          "bytes": 86690,
+          "seconds": 0.0024200120000159586
+        },
+        "bzip2": {
+          "bytes": 87540,
+          "seconds": 0.007013955000047645
+        },
+        "xz": {
+          "bytes": 86720,
+          "seconds": 0.007397716000014043
+        },
+        "zstd": {
+          "bytes": 87615,
+          "seconds": 0.00018163499998991028
+        }
+      },
+      "whole_restricted": {
+        "bytes": 86691,
+        "mode": "identity/1/deflate",
+        "seconds": 0.009082556999942426,
+        "coverage": 16
+      },
+      "original_full": {
+        "bytes": 86691,
+        "mode": "identity/1/deflate",
+        "seconds": 3.858098708000057,
+        "coverage": 198
+      },
+      "uniform": {
+        "bytes": 86690,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.00927229499995974,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 86690,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.009916185999941263,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 86690,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.1394702600000528,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 86690,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 6900,
+          "chunks": 2976,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 0,
+          "peak": 0,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.15478128100005506,
+          "history": [
+            [
+              0,
+              89165,
+              0,
+              0
+            ],
+            [
+              1,
+              89165,
+              0,
+              2
+            ],
+            [
+              2,
+              89165,
+              0,
+              4
+            ],
+            [
+              3,
+              89165,
+              0,
+              12
+            ],
+            [
+              4,
+              89165,
+              0,
+              28
+            ],
+            [
+              5,
+              89165,
+              0,
+              44
+            ],
+            [
+              6,
+              89165,
+              0,
+              84
+            ],
+            [
+              7,
+              89165,
+              0,
+              212
+            ],
+            [
+              8,
+              89165,
+              0,
+              340
+            ],
+            [
+              9,
+              89165,
+              0,
+              628
+            ],
+            [
+              10,
+              89165,
+              0,
+              1396
+            ],
+            [
+              11,
+              89165,
+              0,
+              3060
+            ],
+            [
+              12,
+              86690,
+              256,
+              6900
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 86690,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 2484,
+          "chunks": 876,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 84515724,
+          "peak": 148586,
+          "stage": 9,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.1535058999999137,
+          "history": [
+            [
+              0,
+              89165,
+              0,
+              0
+            ],
+            [
+              1,
+              89165,
+              0,
+              2
+            ],
+            [
+              2,
+              89165,
+              0,
+              12
+            ],
+            [
+              3,
+              89165,
+              0,
+              36
+            ],
+            [
+              4,
+              89165,
+              0,
+              76
+            ],
+            [
+              5,
+              89165,
+              0,
+              156
+            ],
+            [
+              6,
+              89165,
+              0,
+              276
+            ],
+            [
+              7,
+              89165,
+              0,
+              660
+            ],
+            [
+              8,
+              89165,
+              0,
+              1172
+            ],
+            [
+              9,
+              86690,
+              256,
+              2484
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "pcm",
+      "name": "Shorebirds-16k.wav",
+      "source": "Decoded Shorebirds.ogg, FFmpeg mono PCM16 16 kHz",
+      "bytes": 383310,
+      "sha256": "8bbfa23442030f005f49f86729890c96a071548b0b4079d3392063f4a07d6900",
+      "baseline": {
+        "gzip": {
+          "bytes": 315176,
+          "seconds": 0.013965044999963538
+        },
+        "bzip2": {
+          "bytes": 281522,
+          "seconds": 0.026820837000059328
+        },
+        "xz": {
+          "bytes": 295556,
+          "seconds": 0.033042708000039056
+        },
+        "zstd": {
+          "bytes": 312797,
+          "seconds": 0.0007366199999978562
+        }
+      },
+      "whole_restricted": {
+        "bytes": 312810,
+        "mode": "identity/1/zstd",
+        "seconds": 0.051762493999945036,
+        "coverage": 16
+      },
+      "original_full": null,
+      "uniform": {
+        "bytes": 312809,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.05194676200005688,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 312809,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.0708349310000358,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 312809,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.7726698349999879,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 312809,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 23964,
+          "chunks": 17984,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 0,
+          "peak": 0,
+          "stage": 14,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.9129586569999901,
+          "history": [
+            [
+              0,
+              383323,
+              0,
+              0
+            ],
+            [
+              1,
+              383323,
+              0,
+              2
+            ],
+            [
+              2,
+              383323,
+              0,
+              4
+            ],
+            [
+              3,
+              383323,
+              0,
+              12
+            ],
+            [
+              4,
+              383323,
+              0,
+              28
+            ],
+            [
+              5,
+              383323,
+              0,
+              60
+            ],
+            [
+              6,
+              383323,
+              0,
+              100
+            ],
+            [
+              7,
+              383323,
+              0,
+              188
+            ],
+            [
+              8,
+              383323,
+              0,
+              444
+            ],
+            [
+              9,
+              383323,
+              0,
+              764
+            ],
+            [
+              10,
+              383323,
+              0,
+              1436
+            ],
+            [
+              11,
+              383323,
+              0,
+              3356
+            ],
+            [
+              12,
+              383323,
+              0,
+              7324
+            ],
+            [
+              13,
+              383323,
+              0,
+              15516
+            ],
+            [
+              14,
+              312809,
+              256,
+              23964
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 312809,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 4516,
+          "chunks": 2876,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 297336744,
+          "peak": 638850,
+          "stage": 10,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.8294956160000311,
+          "history": [
+            [
+              0,
+              383323,
+              0,
+              0
+            ],
+            [
+              1,
+              383323,
+              0,
+              2
+            ],
+            [
+              2,
+              383323,
+              0,
+              12
+            ],
+            [
+              3,
+              383323,
+              0,
+              36
+            ],
+            [
+              4,
+              383323,
+              0,
+              76
+            ],
+            [
+              5,
+              383323,
+              0,
+              164
+            ],
+            [
+              6,
+              383323,
+              0,
+              332
+            ],
+            [
+              7,
+              383323,
+              0,
+              612
+            ],
+            [
+              8,
+              383323,
+              0,
+              1284
+            ],
+            [
+              9,
+              383323,
+              0,
+              2500
+            ],
+            [
+              10,
+              312809,
+              256,
+              4516
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "mp4-fixture",
+      "name": "example-movie.mp4",
+      "source": "TeX Live mwe example movie (H.264)",
+      "bytes": 194607,
+      "sha256": "6ae61bde7f8023c4cf1a2e7415f255d9548455d5d00bd1d7f785e9b8e8d6835b",
+      "baseline": {
+        "gzip": {
+          "bytes": 67118,
+          "seconds": 0.002598620999947343
+        },
+        "bzip2": {
+          "bytes": 69757,
+          "seconds": 0.018513417000008303
+        },
+        "xz": {
+          "bytes": 63356,
+          "seconds": 0.0071571679999351545
+        },
+        "zstd": {
+          "bytes": 65634,
+          "seconds": 0.0004564009999512564
+        }
+      },
+      "whole_restricted": {
+        "bytes": 65647,
+        "mode": "identity/1/zstd",
+        "seconds": 0.012445457000012539,
+        "coverage": 16
+      },
+      "original_full": null,
+      "uniform": {
+        "bytes": 65646,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.011827221999965332,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 65646,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.015285563999896112,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 65646,
+        "mode": "raw+raw+raw/zstd",
+        "seconds": 0.20348112300007415,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 65646,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 10828,
+          "chunks": 6520,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 0,
+          "peak": 0,
+          "stage": 13,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.23291534999998476,
+          "history": [
+            [
+              0,
+              194620,
+              0,
+              0
+            ],
+            [
+              1,
+              194620,
+              0,
+              2
+            ],
+            [
+              2,
+              194620,
+              0,
+              4
+            ],
+            [
+              3,
+              194620,
+              0,
+              12
+            ],
+            [
+              4,
+              194620,
+              0,
+              28
+            ],
+            [
+              5,
+              194620,
+              0,
+              52
+            ],
+            [
+              6,
+              194620,
+              0,
+              108
+            ],
+            [
+              7,
+              194620,
+              0,
+              236
+            ],
+            [
+              8,
+              194620,
+              0,
+              428
+            ],
+            [
+              9,
+              194620,
+              0,
+              844
+            ],
+            [
+              10,
+              194620,
+              0,
+              1868
+            ],
+            [
+              11,
+              194620,
+              0,
+              3020
+            ],
+            [
+              12,
+              194620,
+              0,
+              5452
+            ],
+            [
+              13,
+              65646,
+              256,
+              10828
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 65646,
+          "mode": "raw+raw+raw/zstd",
+          "steps": 4788,
+          "chunks": 2372,
+          "encodes": 256,
+          "verified": 3,
+          "copied": 281710216,
+          "peak": 357113,
+          "stage": 10,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 0.21743873700006588,
+          "history": [
+            [
+              0,
+              194620,
+              0,
+              0
+            ],
+            [
+              1,
+              194620,
+              0,
+              2
+            ],
+            [
+              2,
+              194620,
+              0,
+              12
+            ],
+            [
+              3,
+              194620,
+              0,
+              36
+            ],
+            [
+              4,
+              194620,
+              0,
+              68
+            ],
+            [
+              5,
+              194620,
+              0,
+              156
+            ],
+            [
+              6,
+              194620,
+              0,
+              340
+            ],
+            [
+              7,
+              194620,
+              0,
+              660
+            ],
+            [
+              8,
+              194620,
+              0,
+              1236
+            ],
+            [
+              9,
+              194620,
+              0,
+              2484
+            ],
+            [
+              10,
+              65646,
+              256,
+              4788
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "raw-video",
+      "name": "Coyote-160x106.yuv",
+      "source": "Derived from Coyote Timelapse, FFmpeg 160x106 yuv420p 8 fps first 3 seconds",
+      "bytes": 610560,
+      "sha256": "ed89a4eb99585ccaab4bf22494068f34d7109fbc715205ef4b2b460d298c28ca",
+      "baseline": {
+        "gzip": {
+          "bytes": 229598,
+          "seconds": 0.02470433200005573
+        },
+        "bzip2": {
+          "bytes": 209669,
+          "seconds": 0.0280766539999604
+        },
+        "xz": {
+          "bytes": 202940,
+          "seconds": 0.029731836999985717
+        },
+        "zstd": {
+          "bytes": 229986,
+          "seconds": 0.0026510410000355478
+        }
+      },
+      "whole_restricted": {
+        "bytes": 202721,
+        "mode": "delta/1/zstd",
+        "seconds": 0.3288176700000349,
+        "coverage": 16
+      },
+      "original_full": null,
+      "uniform": {
+        "bytes": 202727,
+        "mode": "delta1+delta1+delta1/zstd",
+        "seconds": 0.17043113499994433,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 202727,
+        "mode": "delta1+delta1+delta1/zstd",
+        "seconds": 0.17505254600007447,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 202727,
+        "mode": "delta1+delta1+delta1/zstd",
+        "seconds": 2.235847648999993,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 202727,
+          "mode": "delta1+delta1+delta1/zstd",
+          "steps": 24952,
+          "chunks": 20676,
+          "encodes": 256,
+          "verified": 8,
+          "copied": 0,
+          "peak": 0,
+          "stage": 14,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 2.4167123430000856,
+          "history": [
+            [
+              0,
+              610573,
+              0,
+              0
+            ],
+            [
+              1,
+              610573,
+              0,
+              2
+            ],
+            [
+              2,
+              610573,
+              0,
+              4
+            ],
+            [
+              3,
+              610573,
+              0,
+              12
+            ],
+            [
+              4,
+              610573,
+              0,
+              28
+            ],
+            [
+              5,
+              610573,
+              0,
+              60
+            ],
+            [
+              6,
+              610573,
+              0,
+              120
+            ],
+            [
+              7,
+              610573,
+              0,
+              248
+            ],
+            [
+              8,
+              610573,
+              0,
+              376
+            ],
+            [
+              9,
+              610573,
+              0,
+              856
+            ],
+            [
+              10,
+              610573,
+              0,
+              1848
+            ],
+            [
+              11,
+              610573,
+              0,
+              3896
+            ],
+            [
+              12,
+              610573,
+              0,
+              6776
+            ],
+            [
+              13,
+              610573,
+              0,
+              12664
+            ],
+            [
+              14,
+              202727,
+              256,
+              24952
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 202727,
+          "mode": "delta1+delta1+delta1/zstd",
+          "steps": 5420,
+          "chunks": 3924,
+          "encodes": 256,
+          "verified": 8,
+          "copied": 402016256,
+          "peak": 1017600,
+          "stage": 10,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 2.3322210479999512,
+          "history": [
+            [
+              0,
+              610573,
+              0,
+              0
+            ],
+            [
+              1,
+              610573,
+              0,
+              2
+            ],
+            [
+              2,
+              610573,
+              0,
+              12
+            ],
+            [
+              3,
+              610573,
+              0,
+              36
+            ],
+            [
+              4,
+              610573,
+              0,
+              84
+            ],
+            [
+              5,
+              610573,
+              0,
+              176
+            ],
+            [
+              6,
+              610573,
+              0,
+              364
+            ],
+            [
+              7,
+              610573,
+              0,
+              716
+            ],
+            [
+              8,
+              610573,
+              0,
+              1324
+            ],
+            [
+              9,
+              610573,
+              0,
+              2764
+            ],
+            [
+              10,
+              202727,
+              256,
+              5420
+            ]
+          ]
+        }
+      },
+      "stage_limit": 16
+    },
+    {
+      "type": "webm",
+      "name": "Coyote_Timelapse.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coyote_Timelapse.webm",
+      "bytes": 3567039,
+      "sha256": "cb4b3bebbc233426e8459b7f3900f09af855dc20c0329af4dccb3778ac4457d8",
+      "baseline": {
+        "gzip": {
+          "bytes": 3566540,
+          "seconds": 0.0808791580000161
+        },
+        "bzip2": {
+          "bytes": 3580637,
+          "seconds": 0.31231424700001753
+        },
+        "xz": {
+          "bytes": 3567280,
+          "seconds": 0.4513864250000097
+        },
+        "zstd": {
+          "bytes": 3567133,
+          "seconds": 0.0007684219999646302
+        }
+      },
+      "whole_restricted": {
+        "bytes": 3566542,
+        "mode": "identity/1/deflate",
+        "seconds": 0.3271198950000098,
+        "coverage": 16
+      },
+      "original_full": null,
+      "uniform": {
+        "bytes": 3566541,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.3651049019999846,
+        "coverage": 16
+      },
+      "greedy": {
+        "bytes": 3566541,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 0.37958396900000935,
+        "coverage": 4
+      },
+      "exact": {
+        "bytes": 3566541,
+        "mode": "raw+raw+raw/deflate",
+        "seconds": 5.040097131000039,
+        "coverage": 256
+      },
+      "runs": {
+        "0": {
+          "bytes": 3567053,
+          "mode": "ND01/raw",
+          "steps": 25096,
+          "chunks": 24340,
+          "encodes": 0,
+          "verified": 0,
+          "copied": 0,
+          "peak": 0,
+          "stage": 14,
+          "coverage": 0,
+          "total": 256,
+          "seconds": 0.23568580799997108,
+          "history": [
+            [
+              0,
+              3567053,
+              0,
+              0
+            ],
+            [
+              1,
+              3567053,
+              0,
+              2
+            ],
+            [
+              2,
+              3567053,
+              0,
+              4
+            ],
+            [
+              3,
+              3567053,
+              0,
+              12
+            ],
+            [
+              4,
+              3567053,
+              0,
+              28
+            ],
+            [
+              5,
+              3567053,
+              0,
+              60
+            ],
+            [
+              6,
+              3567053,
+              0,
+              124
+            ],
+            [
+              7,
+              3567053,
+              0,
+              252
+            ],
+            [
+              8,
+              3567053,
+              0,
+              508
+            ],
+            [
+              9,
+              3567053,
+              0,
+              808
+            ],
+            [
+              10,
+              3567053,
+              0,
+              1416
+            ],
+            [
+              11,
+              3567053,
+              0,
+              3464
+            ],
+            [
+              12,
+              3567053,
+              0,
+              5864
+            ],
+            [
+              13,
+              3567053,
+              0,
+              10696
+            ],
+            [
+              14,
+              3567053,
+              0,
+              25096
+            ]
+          ]
+        },
+        "2": {
+          "bytes": 3566541,
+          "mode": "raw+raw+raw/deflate",
+          "steps": 21696,
+          "chunks": 20240,
+          "encodes": 256,
+          "verified": 2,
+          "copied": 2128949916,
+          "peak": 5771860,
+          "stage": 12,
+          "coverage": 256,
+          "total": 256,
+          "seconds": 5.510865566999996,
+          "history": [
+            [
+              0,
+              3567053,
+              0,
+              0
+            ],
+            [
+              1,
+              3567053,
+              0,
+              2
+            ],
+            [
+              2,
+              3567053,
+              0,
+              12
+            ],
+            [
+              3,
+              3567053,
+              0,
+              36
+            ],
+            [
+              4,
+              3567053,
+              0,
+              84
+            ],
+            [
+              5,
+              3567053,
+              0,
+              180
+            ],
+            [
+              6,
+              3567053,
+              0,
+              372
+            ],
+            [
+              7,
+              3567053,
+              0,
+              724
+            ],
+            [
+              8,
+              3567053,
+              0,
+              1492
+            ],
+            [
+              9,
+              3567053,
+              0,
+              2816
+            ],
+            [
+              10,
+              3567053,
+              0,
+              5472
+            ],
+            [
+              11,
+              3567053,
+              0,
+              11616
+            ],
+            [
+              12,
+              3566541,
+              256,
+              21696
+            ]
+          ]
+        }
+      },
+      "stage_limit": 14
+    }
+  ]
+}

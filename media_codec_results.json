@@ -1,0 +1,14 @@
+{
+  "flac": {
+    "bytes": 257490,
+    "samples_match": true,
+    "source_pcm_bytes": 383232,
+    "note": "PCM equality, not bit-identical RIFF/WAV container"
+  },
+  "ffv1": {
+    "bytes": 204580,
+    "raw_video_match": true,
+    "source_raw_bytes": 610560,
+    "note": "Exact raw YUV bytes; geometry and frame rate supplied externally to encoder"
+  }
+}

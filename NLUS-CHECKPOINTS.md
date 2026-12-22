@@ -1,5 +1,9 @@
 # Nodus: live-state and cost-weighted NLUS experiments
 
+## Follow-up study
+
+[Choosing checkpoints for a known search profile](studies/nlus-nodus/study.pdf) compares the known-profile phase with two block-aligned schedules. It also proposes a sharper converse for weighted paths and a worst-case bound on the forward work of the greedy phase. [Measurements, code and review questions](studies/nlus-nodus/README.md) are recorded separately from the original experiments below.
+
 ## Research question
 
 Can a fixed-snapshot search reduce *actual repeated computation*, rather than just abstract transition counts? Nodus ND02 retained transformed residual chunks, but a codec still re-encoded the whole residual at every leaf. ND03 factors the shared, stateful compression operation into the path itself, allowing a snapshot to preserve the live DEFLATE state (dictionary, pending state, emitted bytes) with Python's `compressobj.copy()`. No flush occurs at block boundaries; one final flush completes a single stream. This is an implementation of the fixed-snapshot idea, not a claim that checkpointing codecs or sharing prefixes is novel.

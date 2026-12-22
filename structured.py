@@ -10,6 +10,7 @@ import numpy as np
 import nodus
 import mixed
 from nlus_phase import phase
+from block_schedule import aligned, block_budget
 
 MAGIC=b'ND03'
 CHUNK=16384
@@ -258,20 +259,33 @@ class Machine:
         else:self.state=self.clone(self.saved[band-1])
 
 
-def search(data,slots=2,stream=True,known=True,geometry=None,max_stage=16):
+def search(data,slots=2,stream=True,known=True,geometry=None,max_stage=16,*,schedule='phase'):
     layout=detect(data,geometry);layout.validate()
     if not 0<=slots<=8 or not 0<=max_stage<=24:raise ValueError('invalid budget')
     result={'best':mixed.incumbent(data),'seen':set(),'hashes':{}}
     counters=dict(steps=0,transforms=0,feed_bytes=0,encodes=0,verified=0,copies=0,copy_bytes=0,peak_visible=0,copy_seconds=0.,codec_seconds=0.)
     start=time.perf_counter()
     # A known shape permits a single sufficient phase; unknown shape still doubles.
-    budgets=[path_budget(layout,slots)] if known else [1<<i for i in range(max_stage+1)]
+    if schedule == 'phase':
+        budgets = [path_budget(layout,slots)] if known else [1<<i for i in range(max_stage+1)]
+    elif schedule in ('aligned', 'move'):
+        if not known or not stream or slots < 2:
+            raise ValueError('block schedules require streaming, known shape and at least two slots')
+        required = block_budget(layout, CHUNK)
+        if required > 1 << max_stage:
+            raise ValueError(f'block schedule requires --stage >= {(required-1).bit_length()} or use --schedule phase')
+        budgets = [required]
+    else:
+        raise ValueError('unknown search schedule')
     history=[]
     for B in budgets:
         # Respect user stage cap even if known sufficient phase exceeds it.
         if B>1<<max_stage: B=1<<max_stage
         sim=Machine(data,layout,slots,result,stream)
-        phase(sim,B,slots)
+        if schedule == 'phase':
+            phase(sim,B,slots)
+        else:
+            aligned(sim, move=schedule == 'move')
         for k in counters:
             v=getattr(sim,k);counters[k]=max(v,counters[k]) if k=='peak_visible' else counters[k]+v
         del sim
@@ -308,10 +322,20 @@ def mode(a):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('action',choices=['compress','decompress']);p.add_argument('source',type=Path);p.add_argument('destination',type=Path);p.add_argument('--geometry',nargs=2,type=int);p.add_argument('--slots',type=int,default=2);p.add_argument('--stage',type=int,default=16);p.add_argument('--doubling',action='store_true');p.add_argument('--late',action='store_true');p.add_argument('--portfolio',action='store_true',help='direct reference over all six residual encoders')
-    a=p.parse_args();x=a.source.read_bytes()
+    p.add_argument('--schedule', choices=('phase', 'aligned', 'move'), default='phase',
+                   help='phase is the default. aligned and move run the full streaming menu with two slots')
+    a=p.parse_args()
+    if a.schedule != 'phase' and (a.portfolio or a.action != 'compress'):
+        p.error('block schedules apply only to compression without --portfolio')
+    x=a.source.read_bytes()
     if a.action=='compress':
         if a.portfolio:out,stats,_=direct(x,a.geometry,range(6))
-        else:out,stats,_=search(x,a.slots,not a.late,not a.doubling,a.geometry,a.stage)
+        else:
+            try:
+                out,stats,_=search(x,a.slots,not a.late,not a.doubling,a.geometry,a.stage,
+                                   schedule=a.schedule)
+            except ValueError as exc:
+                p.error(str(exc))
         print(mode(out),len(x),len(out),stats)
     else:out=decompress(x)
     with a.destination.open('xb') as f:f.write(out)

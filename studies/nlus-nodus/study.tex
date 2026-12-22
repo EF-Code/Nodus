@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\definecolor{ink}{HTML}{114860}
+\usepackage[colorlinks,urlcolor=ink,linkcolor=ink]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\setlength{\headheight}{14pt}
+\fancyhead[L]{\small\textcolor{ink}{NLUS \quad / \quad Nodus \quad / \quad Research note}}
+\fancyhead[R]{\small 22 December 2026}
+\fancyfoot[L]{\small Working draft for independent review}
+\fancyfoot[R]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+{\LARGE\bfseries Choosing checkpoints for a known search profile\par}
+\medskip
+{\large A sharper NLUS lower bound and an ND03 experiment\par}
+\medskip
+\noindent Emmanuel Francis\par
+\bigskip
+
+\noindent\textbf{Main finding.} A budget that admits every candidate can place checkpoints after the expensive work has already been repeated. On six public inputs, a traversal aligned to completed predictor blocks cut the sum of median search times from 5.606 to 4.943 seconds. Every run used the same two slots, candidate order and verification policy. This is a change in the cost of finding the answer. The compressed bytes stayed the same.
+
+\section*{What transfers to search}
+
+\textbf{Preserve useful work.} ND03 moves compression from the leaf into the shared path. A checkpoint then contains a live encoder state. The same principle applies to a simulation, parser or other deterministic prefix whenever copies preserve all subsequent behavior. At equal logical step counts, two representations can have very different replay costs.
+
+\textbf{Distinguish admission from total work.} For a known profile let $C_i$ be the forward cost through step $i$, and $M_i$ the number of vertices at that depth. For common cut depths $0=t_0<\cdots<t_q=n$ with $q\le k+1$, write
+\[
+ a_j=M_{t_j}(C_{t_j}-C_{t_{j-1}}).
+\]
+Minimizing $\max_j a_j$ gives the smallest sufficient segment threshold. Minimizing $\sum_j a_j$ gives the least total forward work among these fixed-depth partitions. Even the same cost estimates can give different recommendations. On the GPL fixture the unit-cost phase chooses endpoints $(8,11,13)$ with threshold 192 and total 448. The minimum-sum choice $(4,8,13)$ raises the threshold to 320 and reduces work to 400.
+
+\textbf{Measure what changes.} Holding the 64 candidates fixed makes it possible to isolate scheduling effects. Exhaustive archive size cannot distinguish schedulers that examine the same candidates and use the same deterministic tie rule. Deadlines introduce a different question. Earlier coverage can improve the incumbent but no particular improvement follows from the work bound.
+
+\section*{Scope}
+Pages 2--3 give proof proposals and limits. Page 4 describes the measurements. The comparison uses \href{https://github.com/EF-Code/Nodus/tree/cce05c0b6ee36a3d2c8be20094b7051bf54e226c}{Nodus cce05c0} and \href{https://github.com/EF-Code/non-deterministic-levin-search/tree/8169c74273df308ebd963f6f67dbb964fcad5b8d}{NLUS 8169c74}. The proofs build on the \href{https://github.com/EF-Code/non-deterministic-levin-search/blob/8169c74273df308ebd963f6f67dbb964fcad5b8d/replay/charges.pdf}{occurrence argument for replay} and \href{https://doi.org/10.5281/zenodo.25516620}{NLUS v2}. This AI-assisted study awaits independent review. Priority is open.
+
+\newpage
+\section*{1 \quad A sharper converse for weighted paths}
+
+A deterministic replay machine has a freely resettable root, one active state and $k$ saved copies. Only an advance, restore or reset supplies an active state. No reverse steps or reconstruction from metadata are allowed. Advances cost positive amounts fixed on the tree. A nonnegative mass function $w$ has root value one and child masses summing to at most the parent mass. Use positive masses on the paths of interest. For the path to $v$ let $C_i$ be the cumulative cost and $w_i$ the mass at depth $i$. Define
+\[
+ P_k(v)=\min_{0=t_0<\cdots<t_q=|v|,\ q\le k+1}
+             \max_j (C_{t_j}-C_{t_{j-1}})/w_{t_j}.
+\]
+Here $|v|$ denotes depth. No checkpoint inside an atomic step is permitted.
+
+\begin{theorem}
+If a run with forward cost $W$ visits a set $S$ of distinct nonroot leaves, then for every $B>0$,
+\[
+ \boxed{B\sum_{v\in S:\ P_k(v)\ge B} w(v)\le W.}
+\]
+The constant one is optimal, even on a single unary path with $k=0$.
+\end{theorem}
+
+\begin{proof}
+Make every advance its own occurrence, attached to the occurrence that supplied its parent. Restores refer to that same occurrence. Steps out of the root start separate trees. Keep the ancestors of one visit per selected leaf, including those visits. This cannot increase the sum of incoming costs.
+
+Use the rank argument from the NLUS replay notes. A leaf occurrence has rank zero. A unary parent inherits its child's rank. With two or more children of ranks $a_1\ge a_2\ge\cdots$, assign $\max(a_1,1+a_2)$. A rank-$s$ subtree needs $s+1$ positions simultaneously at some cut between creation and its last retained step. Inductively the highest child supplies its peak. During the earlier-finishing of the two highest children, the parent or a position in the other child must also be present to supply that child's last retained step. Recomputing the same label would create another occurrence. Thus every rank is at most $k$ even under interleaving.
+
+Partition the occurrences into maximal chains of equal rank. No occurrence has two children of its own rank. Assign each incoming edge to its destination's chain, including the edge entering the chain. Each chosen path now has at most $k+1$ segments since ranks strictly decrease at chain changes.
+
+For each leaf with $P_k\ge B$, at least one of these segments costs at least $B$ times its endpoint mass. Assign that leaf to one such chain. Among assigned endpoints on a chain take the earliest. All assigned leaves descend from it, so their distinct masses sum to at most its mass. The chain prefix through it already pays $B$ times that mass. Different chains spend disjoint advances. Summing proves the bound.
+\end{proof}
+This sharpens the factor two in the unit-cost segment converse of \href{https://github.com/EF-Code/non-deterministic-levin-search/blob/8169c74273df308ebd963f6f67dbb964fcad5b8d/manuscript.pdf}{the NLUS working manuscript, Theorem 37}. The lower bound does not require the scheduler to know costs in advance.
+
+\newpage
+\section*{2 \quad What the threshold can and cannot optimize}
+
+For a unary/binary tree with costs known before each step and identical across a fork, the Nodus weighted phase has the usual upper bound $(k+1)B$ on rejecting trees. Assume positive integer costs, unit root mass and equal splitting. Extending the longest feasible prefix is sufficient since a later start only decreases cost to a fixed endpoint. The first rejected edge starts another segment only if it fits by itself. As each fork passes or fails together, the maximal local routes at one segment index have prefix-free endpoints. Enumerating those routes once each charges at most $B$ times their total mass, at most $B$. This upper argument needs the observability and symmetry assumptions. The converse on page 2 does not.
+
+\begin{theorem}
+Suppose all paths share a nonempty finite unary/binary profile, with common costs by depth and equal mass splitting. Run one greedy phase at the least sufficient budget $P$. With $k$ slots, the supremum of its forward work divided by the optimum unrestricted full-coverage work is $k+1$.
+\end{theorem}
+\begin{proof}
+All leaves have score $P$ and their masses sum to one. The converse gives $\mathrm{OPT}\ge P$ and the phase upper bound gives the ratio.
+
+For sharpness fix $k\ge1$, $R=2^b$ and $T>b$. For $i=1,\ldots,k$ concatenate a unary stretch of cost $TR^{k-i}-b$ and $b$ binary unit steps. Append a final unary stretch of cost $T$. All unary stretches may be expanded into unit edges. Each of the $k+1$ displayed blocks costs $P=TR^k$ when multiplied by its endpoint width. At most $k$ cuts leave at least one block without an internal cut. Its containing segment therefore scores at least $P$. The displayed cuts attain $P$, and longest-prefix greedy ends precisely at each saturated boundary. Its work is $(k+1)P$.
+
+Instead cut just before each binary stretch. Traversing every segment route once, holding its entry while needed, costs
+\[
+  P+kP/R+bR^k-b .
+\]
+Indeed the first segment costs $P/R-b$, the next $k-1$ cost $P/R$ each, and the last costs $P+bR^k$. Taking $T=R$ and letting $b$ grow proves sharpness. For $k=0$ there is no reuse and the ratio is one.
+\end{proof}
+
+\paragraph{Choosing cuts.} The known-profile sum optimum satisfies
+\[
+ D_j(i)=\min_{0\le d<i}\{D_{j-1}(d)+M_i(C_i-C_d)\}.
+\]
+Set $D_0(0)=0$ and infeasible entries to infinity. Minimize $D_j(n)$ over $1\le j\le k+1$. This $O((k+1)n^2)$ reference calculation concerns shared cut depths. The proof of sharpness compares against unrestricted replay. It does not assert that fixed-depth plans always attain the unrestricted optimum.
+
+\newpage
+\section*{3 \quad Controlled ND03 replay}
+
+All seven inputs matched the hashes in the pinned Nodus archive. For each file we evaluated direct enumeration once, then ran five shuffled rounds of the following three streaming variants, with 64 descriptions in the same order. Times include setup, planning where used, codec calls, archive digesting, incumbent verification and final decode. They exclude reference enumeration and the post-run comparison. All candidate digests matched the reference and the winning archives matched byte for byte.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Input & Phase (ms) & Aligned (ms) & Move (ms) & Archive bytes\\
+\midrule
+GPL-3 &46.77&40.20&40.81&12,132\\
+NLUS v2 PDF&683.97&588.96&564.83&716,480\\
+Shorebirds OGG&85.83&83.79&77.98&86,692\\
+Shorebirds PCM&824.24&710.00&692.95&276,349\\
+Coyote raw YUV&1,197.68&1,057.46&1,058.80&204,245\\
+Coyote WebM&2,767.21&2,462.57&2,543.89&3,566,543\\
+\midrule
+Synthetic control&257.59&207.25&211.47&23,473\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Phase} runs the original known-profile traversal with two slots. \textbf{Aligned} saves after each completed first and second block and continues directly into the first child. \textbf{Move} also transfers ownership of the saved state on its last use, before any further mutation. The experiment changes the traversal implementation as well as cut positions. It cannot attribute the entire timing effect to either change alone.
+
+All inputs used 96 transforms and 208 clones under the phase. Aligned used $4+16+64=84$ transforms and $20(1+3)=80$ clones. Move used 60 clones. Each of 20 saved states serves four alternatives, and its last user can consume the copy. On six public files the sums of median times were 5.606, 4.943 and 4.979 seconds, respectively. Codec input per pass fell from 173,419,312 to 151,741,144 bytes. Both alternatives won all 30 paired comparisons with the phase. Lower clone counts alone did not consistently predict lower elapsed time.
+
+The aligned schedule minimizes the sum objective on these 14 profiles (unit and estimated cost for seven inputs). The NLUS replay planner also confirmed minimum feed bytes on the contracted three-block tree with prefix charged per reset and suffix per leaf. This control excludes extra checkpoints inside a block, transfer prices, transform banks and different candidate menus. Two saved states are a count limit, not a bound on native memory.
+
+\paragraph{Validation.} The separate lower-bound audit used 190 tree shapes, three cost and mass regimes, and zero through two slots. It checked 23,091 thresholds by exact shortest paths and explicit path partitions. Finite tests cannot replace proof review. See the \href{https://github.com/EF-Code/Nodus/tree/main/studies/nlus-nodus}{study archive} for raw samples, code, limits of the mass bound and reproduction instructions.
+\end{document}

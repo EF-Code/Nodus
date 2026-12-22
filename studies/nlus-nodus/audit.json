@@ -1,0 +1,356 @@
+{
+  "profiles": [
+    {
+      "name": "GPL-3.txt",
+      "unit": true,
+      "budget": 192,
+      "greedy_ends": [
+        8,
+        11,
+        13
+      ],
+      "greedy_work": 448,
+      "sum_ends": [
+        4,
+        8,
+        13
+      ],
+      "sum_work": 400,
+      "sum_bottleneck": 320
+    },
+    {
+      "name": "GPL-3.txt",
+      "unit": false,
+      "budget": 896,
+      "greedy_ends": [
+        8,
+        11,
+        13
+      ],
+      "greedy_work": 2560,
+      "sum_ends": [
+        4,
+        8,
+        13
+      ],
+      "sum_work": 2248,
+      "sum_bottleneck": 1728
+    },
+    {
+      "name": "NLUS-Francis-v2.pdf",
+      "unit": true,
+      "budget": 640,
+      "greedy_ends": [
+        36,
+        46,
+        55
+      ],
+      "greedy_work": 1792,
+      "sum_ends": [
+        18,
+        36,
+        55
+      ],
+      "sum_work": 1576,
+      "sum_bottleneck": 1216
+    },
+    {
+      "name": "NLUS-Francis-v2.pdf",
+      "unit": false,
+      "budget": 15424,
+      "greedy_ends": [
+        36,
+        39,
+        55
+      ],
+      "greedy_work": 46144,
+      "sum_ends": [
+        18,
+        36,
+        55
+      ],
+      "sum_work": 40384,
+      "sum_bottleneck": 30784
+    },
+    {
+      "name": "Shorebirds.ogg",
+      "unit": true,
+      "budget": 192,
+      "greedy_ends": [
+        10,
+        13,
+        16
+      ],
+      "greedy_work": 544,
+      "sum_ends": [
+        5,
+        10,
+        16
+      ],
+      "sum_work": 484,
+      "sum_bottleneck": 384
+    },
+    {
+      "name": "Shorebirds.ogg",
+      "unit": false,
+      "budget": 2048,
+      "greedy_ends": [
+        10,
+        13,
+        16
+      ],
+      "greedy_work": 6016,
+      "sum_ends": [
+        5,
+        10,
+        16
+      ],
+      "sum_work": 5272,
+      "sum_bottleneck": 4032
+    },
+    {
+      "name": "Shorebirds-16k.wav",
+      "unit": true,
+      "budget": 384,
+      "greedy_ends": [
+        22,
+        28,
+        34
+      ],
+      "greedy_work": 1120,
+      "sum_ends": [
+        11,
+        22,
+        34
+      ],
+      "sum_work": 988,
+      "sum_bottleneck": 768
+    },
+    {
+      "name": "Shorebirds-16k.wav",
+      "unit": false,
+      "budget": 8128,
+      "greedy_ends": [
+        22,
+        25,
+        34
+      ],
+      "greedy_work": 24256,
+      "sum_ends": [
+        11,
+        22,
+        34
+      ],
+      "sum_work": 21232,
+      "sum_bottleneck": 16192
+    },
+    {
+      "name": "Coyote-160x106.yuv",
+      "unit": true,
+      "budget": 576,
+      "greedy_ends": [
+        32,
+        41,
+        49
+      ],
+      "greedy_work": 1600,
+      "sum_ends": [
+        16,
+        32,
+        49
+      ],
+      "sum_work": 1408,
+      "sum_bottleneck": 1088
+    },
+    {
+      "name": "Coyote-160x106.yuv",
+      "unit": false,
+      "budget": 12864,
+      "greedy_ends": [
+        32,
+        35,
+        49
+      ],
+      "greedy_work": 38464,
+      "sum_ends": [
+        16,
+        32,
+        49
+      ],
+      "sum_work": 33664,
+      "sum_bottleneck": 25664
+    },
+    {
+      "name": "Coyote_Timelapse.webm",
+      "unit": true,
+      "budget": 2496,
+      "greedy_ends": [
+        152,
+        191,
+        229
+      ],
+      "greedy_work": 7360,
+      "sum_ends": [
+        76,
+        152,
+        229
+      ],
+      "sum_work": 6448,
+      "sum_bottleneck": 4928
+    },
+    {
+      "name": "Coyote_Timelapse.webm",
+      "unit": false,
+      "budget": 74496,
+      "greedy_ends": [
+        152,
+        155,
+        229
+      ],
+      "greedy_work": 223360,
+      "sum_ends": [
+        76,
+        152,
+        229
+      ],
+      "sum_work": 195448,
+      "sum_bottleneck": 148928
+    },
+    {
+      "name": "mixed-control",
+      "unit": true,
+      "budget": 192,
+      "greedy_ends": [
+        10,
+        13,
+        16
+      ],
+      "greedy_work": 544,
+      "sum_ends": [
+        5,
+        10,
+        16
+      ],
+      "sum_work": 484,
+      "sum_bottleneck": 384
+    },
+    {
+      "name": "mixed-control",
+      "unit": false,
+      "budget": 2176,
+      "greedy_ends": [
+        10,
+        13,
+        16
+      ],
+      "greedy_work": 6400,
+      "sum_ends": [
+        5,
+        10,
+        16
+      ],
+      "sum_work": 5608,
+      "sum_bottleneck": 4288
+    }
+  ],
+  "partitions": 400,
+  "examples": [
+    {
+      "k": 1,
+      "b": 3,
+      "t": 8,
+      "cap": 64,
+      "greedy": 128,
+      "shifted": 93,
+      "best": 92,
+      "ratio": 1.391304347826087
+    },
+    {
+      "k": 1,
+      "b": 6,
+      "t": 64,
+      "cap": 4096,
+      "greedy": 8192,
+      "shifted": 4538,
+      "best": 4534,
+      "ratio": 1.8067931186590207
+    },
+    {
+      "k": 1,
+      "b": 10,
+      "t": 1024,
+      "cap": 1048576,
+      "greedy": 2097152,
+      "shifted": 1059830,
+      "best": 1059822,
+      "ratio": 1.9787775683086406
+    },
+    {
+      "k": 2,
+      "b": 3,
+      "t": 8,
+      "cap": 512,
+      "greedy": 1536,
+      "shifted": 829,
+      "best": 829,
+      "ratio": 1.8528347406513872
+    },
+    {
+      "k": 2,
+      "b": 6,
+      "t": 64,
+      "cap": 262144,
+      "greedy": 786432,
+      "shifted": 294906,
+      "best": 294906,
+      "ratio": 2.666720921242701
+    },
+    {
+      "k": 2,
+      "b": 10,
+      "t": 1024,
+      "cap": 1073741824,
+      "greedy": 3221225472,
+      "shifted": 1086324726,
+      "best": 1086324726,
+      "ratio": 2.96525099254714
+    },
+    {
+      "k": 3,
+      "b": 3,
+      "t": 8,
+      "cap": 4096,
+      "greedy": 16384,
+      "shifted": 7165,
+      "best": 7165,
+      "ratio": 2.2866713189113748
+    },
+    {
+      "k": 3,
+      "b": 6,
+      "t": 64,
+      "cap": 16777216,
+      "greedy": 67108864,
+      "shifted": 19136506,
+      "best": 19136506,
+      "ratio": 3.5068504145950152
+    },
+    {
+      "k": 3,
+      "b": 10,
+      "t": 1024,
+      "cap": 1099511627776,
+      "greedy": 4398046511104,
+      "shifted": 1113470271478,
+      "best": 1113470271478,
+      "ratio": 3.94985535201233
+    }
+  ],
+  "audit": {
+    "shapes": 190,
+    "runs": 1710,
+    "masks": 13482,
+    "thresholds": 23091,
+    "tight": 2223
+  }
+}

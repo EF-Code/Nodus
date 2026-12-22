@@ -7,6 +7,8 @@ A research prototype for lossless file compression using fixed-snapshot Non-dete
 
 Nodus searches a finite description language of reversible byte predictors and residual encoders. It reuses the published NLUS v2 segment traversal, rather than introducing a new heuristic called NLUS. The shortest verified complete archive found within a specified stage budget is returned; the raw input is always a fallback.
 
+[NLUS–Nodus study](studies/nlus-nodus/README.md) · [Research note (PDF)](studies/nlus-nodus/study.pdf) · [Raw measurements](studies/nlus-nodus/results.jsonl)
+
 ## Run
 
 Python 3.10+; Zstandard is an optional encoder/decoder dependency but is required for the benchmark.
@@ -86,3 +88,16 @@ python mixed.py decompress output.nd restored.bin
 python structured.py compress input.wav output.nd --slots 2
 python structured.py decompress output.nd restored.wav
 ```
+
+
+## NLUS–Nodus study
+
+The [study and reproduction guide](studies/nlus-nodus/README.md) compare three streaming schedules on the same 64-description ND03 menu. The aligned schedule reduced the sum of per-file median times from 5.606 to 4.943 seconds on six public inputs. All three schedules produced the same winning bytes.
+
+~~~sh
+python structured.py compress input.bin aligned.nd --schedule aligned
+python structured.py compress input.bin moved.nd --schedule move
+python structured.py decompress aligned.nd restored.bin
+~~~
+
+The default remains `--schedule phase`. The `aligned` schedule checkpoints after the first and second blocks. The `move` variant also consumes each checkpoint on its final use. Both require at least two slots, a known profile, streaming mode and a stage cap sufficient for all 64 candidates. A low cap reports the minimum required stage. Use the default phase for partial search, late compression or doubling. These scheduling choices require no archive format changes.

@@ -1,5 +1,8 @@
 # Nodus
 
+> [!IMPORTANT]
+> **Status: Experimental foundation.** Nodus is an early-stage research prototype for exploring lossless compression and NLUS-based search, not a production-ready archiver. Do not use it for production archival, backups, or critical data. Archive formats and interfaces may change. Current benchmarks cover limited datasets and configurations; they do not establish a general compression or search-speed advantage. Independent validation and assessment of research novelty remain pending.
+
 A research prototype for lossless file compression using fixed-snapshot Non-deterministic Levin Universal Search (NLUS).
 
 Nodus searches a finite description language of reversible byte predictors and residual encoders. It reuses the published NLUS v2 segment traversal, rather than introducing a new heuristic called NLUS. The shortest verified complete archive found within a specified stage budget is returned; the raw input is always a fallback.

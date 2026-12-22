@@ -1,0 +1,436 @@
+{
+  "repeats": 3,
+  "python": "3.12.16",
+  "rows": [
+    {
+      "name": "GPL-3.txt",
+      "bytes": 35149,
+      "archive": 12132,
+      "runs": {
+        "stream-1-weighted": {
+          "steps": 544,
+          "transforms": 128,
+          "feed_bytes": 1499712,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 192,
+          "peak_visible": 2,
+          "copy_seconds": 0.0009073670005363965,
+          "codec_seconds": 0.04944908700076667,
+          "seconds": 0.056614038000134315,
+          "coverage": 64,
+          "budget": 1696,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.05963118500017117,
+            0.056614038000134315,
+            0.052965334999953484
+          ]
+        },
+        "stream-1-unit": {
+          "steps": 544,
+          "transforms": 128,
+          "feed_bytes": 1499712,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 192,
+          "peak_visible": 2,
+          "copy_seconds": 0.0025871140010167437,
+          "codec_seconds": 0.04594060199883643,
+          "seconds": 0.054327029999967635,
+          "coverage": 64,
+          "total": 64,
+          "budget": 288,
+          "history": [
+            [
+              288,
+              64,
+              12132,
+              1499712
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.05311135299984926,
+            0.05468951400007427,
+            0.054327029999967635
+          ]
+        },
+        "stream-2-weighted": {
+          "steps": 448,
+          "transforms": 96,
+          "feed_bytes": 1124800,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 1500192,
+          "peak_visible": 11721,
+          "copy_seconds": 0.0035822159973122325,
+          "codec_seconds": 0.04115191499795401,
+          "seconds": 0.04955616699999155,
+          "coverage": 64,
+          "budget": 896,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.05047485799991591,
+            0.049183243000015864,
+            0.04955616699999155
+          ]
+        },
+        "late-1-weighted": {
+          "steps": 832,
+          "transforms": 192,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 128,
+          "copy_bytes": 4499072,
+          "peak_visible": 35149,
+          "copy_seconds": 0.00018867400103772525,
+          "codec_seconds": 0.05663651199893138,
+          "seconds": 0.06362051800010704,
+          "coverage": 64,
+          "budget": 2816,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.06965408900009606,
+            0.05812522299993361,
+            0.06362051800010704
+          ]
+        },
+        "stream-2-unit": {
+          "steps": 448,
+          "transforms": 96,
+          "feed_bytes": 1124800,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 1500192,
+          "peak_visible": 11721,
+          "copy_seconds": 0.003106268999999884,
+          "codec_seconds": 0.04125794199921984,
+          "seconds": 0.047711507000030906,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              12132,
+              1124800
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.047711507000030906,
+            0.04290034700011347,
+            0.04982194000012896
+          ]
+        },
+        "late-1-unit": {
+          "steps": 544,
+          "transforms": 128,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 2249472,
+          "peak_visible": 23432,
+          "copy_seconds": 0.00017712499993649544,
+          "codec_seconds": 0.05481457300015791,
+          "seconds": 0.05939810899985787,
+          "coverage": 64,
+          "total": 64,
+          "budget": 288,
+          "history": [
+            [
+              288,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.06606787400005487,
+            0.05939810899985787,
+            0.057385435000014695
+          ]
+        },
+        "late-2-weighted": {
+          "steps": 832,
+          "transforms": 192,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 256,
+          "copy_bytes": 7498368,
+          "peak_visible": 58581,
+          "copy_seconds": 0.00033739800073817605,
+          "codec_seconds": 0.06293590199925347,
+          "seconds": 0.07043231600005129,
+          "coverage": 64,
+          "budget": 2240,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.07043231600005129,
+            0.05706029699990722,
+            0.07491263899987644
+          ]
+        },
+        "late-2-unit": {
+          "steps": 448,
+          "transforms": 96,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 6373632,
+          "peak_visible": 58581,
+          "copy_seconds": 0.00024057199834714993,
+          "codec_seconds": 0.0559179589993164,
+          "seconds": 0.05950976700000865,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.06979748399999153,
+            0.056295050000017,
+            0.05950976700000865
+          ]
+        }
+      }
+    },
+    {
+      "name": "mixed-control",
+      "bytes": 98304,
+      "archive": 23473,
+      "runs": {
+        "stream-1-weighted": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 4194304,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 96,
+          "copy_bytes": 2388930,
+          "peak_visible": 39079,
+          "copy_seconds": 0.0017412749994036858,
+          "codec_seconds": 0.3491464719982105,
+          "seconds": 0.36581537899996874,
+          "coverage": 64,
+          "budget": 4256,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.373548368999991,
+            0.36581537899996874,
+            0.3419526569998652
+          ]
+        },
+        "stream-1-unit": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 4194304,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 96,
+          "copy_bytes": 2388930,
+          "peak_visible": 39079,
+          "copy_seconds": 0.0018057699999189936,
+          "codec_seconds": 0.3297556640000039,
+          "seconds": 0.34562942399998065,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              23473,
+              4194304
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.3623380300000463,
+            0.34562942399998065,
+            0.32585699300011584
+          ]
+        },
+        "stream-2-weighted": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 3145728,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 208,
+          "copy_bytes": 9370319,
+          "peak_visible": 110926,
+          "copy_seconds": 0.006059490998950423,
+          "codec_seconds": 0.2529786610039082,
+          "seconds": 0.2745646239998223,
+          "coverage": 64,
+          "budget": 2176,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.26435636499991233,
+            0.2813229869998395,
+            0.2745646239998223
+          ]
+        },
+        "late-1-weighted": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 128,
+          "copy_bytes": 12582912,
+          "peak_visible": 98304,
+          "copy_seconds": 0.0002980250001201057,
+          "codec_seconds": 0.5534836590013583,
+          "seconds": 0.5684121680001226,
+          "coverage": 64,
+          "budget": 6784,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.5831108630000017,
+            0.5048626969999077,
+            0.5684121680001226
+          ]
+        },
+        "stream-2-unit": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 3145728,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 208,
+          "copy_bytes": 9370319,
+          "peak_visible": 110926,
+          "copy_seconds": 0.005856144998233503,
+          "codec_seconds": 0.2410011189990655,
+          "seconds": 0.2600426880001123,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              23473,
+              3145728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.2607015280000269,
+            0.254721052999912,
+            0.2600426880001123
+          ]
+        },
+        "late-1-unit": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 96,
+          "copy_bytes": 6291456,
+          "peak_visible": 65536,
+          "copy_seconds": 0.00025160499944831827,
+          "codec_seconds": 0.510038136999583,
+          "seconds": 0.5235269350000635,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.532404698999926,
+            0.5235269350000635,
+            0.5002828880001289
+          ]
+        },
+        "late-2-weighted": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 256,
+          "copy_bytes": 20971520,
+          "peak_visible": 163840,
+          "copy_seconds": 0.000380199001483561,
+          "codec_seconds": 0.5070308339991243,
+          "seconds": 0.5226408529999844,
+          "coverage": 64,
+          "budget": 6144,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.49809279500004777,
+            0.5226408529999844,
+            0.5457256629999847
+          ]
+        },
+        "late-2-unit": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 208,
+          "copy_bytes": 17825792,
+          "peak_visible": 163840,
+          "copy_seconds": 0.0004705480002940021,
+          "codec_seconds": 0.5129368899997644,
+          "seconds": 0.5271760619998531,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5271760619998531,
+            0.4969799339999099,
+            0.5857968230000097
+          ]
+        }
+      }
+    }
+  ]
+}

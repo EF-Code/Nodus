@@ -3,3 +3,5 @@ __pycache__/
 *.nd
 media/
 real_results_subset.json
+structured_results_subset.json
+cost_results_subset.json

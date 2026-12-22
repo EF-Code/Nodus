@@ -1,0 +1,410 @@
+[
+  {
+    "name": "Shorebirds-16k.wav",
+    "budget_seconds": 0.1,
+    "medians": {
+      "late": {
+        "bytes": 300577,
+        "coverage": 5,
+        "seconds": 0.11073622000003525,
+        "feed_bytes": 1916550,
+        "steps": 104
+      },
+      "stream": {
+        "bytes": 290536,
+        "coverage": 7,
+        "seconds": 0.10049795999998423,
+        "feed_bytes": 1533084,
+        "steps": 139
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 300577,
+          "coverage": 5,
+          "seconds": 0.11073622000003525,
+          "feed_bytes": 1916550,
+          "steps": 104
+        },
+        {
+          "bytes": 300577,
+          "coverage": 5,
+          "seconds": 0.10331818100007695,
+          "feed_bytes": 1916550,
+          "steps": 104
+        },
+        {
+          "bytes": 290536,
+          "coverage": 6,
+          "seconds": 0.11947011699999166,
+          "feed_bytes": 2299860,
+          "steps": 116
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 290536,
+          "coverage": 6,
+          "seconds": 0.10029652299999725,
+          "feed_bytes": 1277596,
+          "steps": 116
+        },
+        {
+          "bytes": 290536,
+          "coverage": 7,
+          "seconds": 0.10135339099997509,
+          "feed_bytes": 1533084,
+          "steps": 139
+        },
+        {
+          "bytes": 290536,
+          "coverage": 8,
+          "seconds": 0.10049795999998423,
+          "feed_bytes": 1615082,
+          "steps": 148
+        }
+      ]
+    }
+  },
+  {
+    "name": "Shorebirds-16k.wav",
+    "budget_seconds": 0.3,
+    "medians": {
+      "late": {
+        "bytes": 290536,
+        "coverage": 16,
+        "seconds": 0.3072391119999338,
+        "feed_bytes": 6132960,
+        "steps": 280
+      },
+      "stream": {
+        "bytes": 277620,
+        "coverage": 23,
+        "seconds": 0.3005859590000455,
+        "feed_bytes": 4599252,
+        "steps": 419
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 290536,
+          "coverage": 15,
+          "seconds": 0.3106938099999752,
+          "feed_bytes": 5749650,
+          "steps": 268
+        },
+        {
+          "bytes": 290536,
+          "coverage": 16,
+          "seconds": 0.3072391119999338,
+          "feed_bytes": 6132960,
+          "steps": 280
+        },
+        {
+          "bytes": 290536,
+          "coverage": 16,
+          "seconds": 0.3053234970000176,
+          "feed_bytes": 6132960,
+          "steps": 280
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 277620,
+          "coverage": 24,
+          "seconds": 0.3004264429998784,
+          "feed_bytes": 4714018,
+          "steps": 430
+        },
+        {
+          "bytes": 288085,
+          "coverage": 18,
+          "seconds": 0.3005859590000455,
+          "feed_bytes": 3659142,
+          "steps": 334
+        },
+        {
+          "bytes": 277620,
+          "coverage": 23,
+          "seconds": 0.30111184099996535,
+          "feed_bytes": 4599252,
+          "steps": 419
+        }
+      ]
+    }
+  },
+  {
+    "name": "Shorebirds-16k.wav",
+    "budget_seconds": 0.6,
+    "medians": {
+      "late": {
+        "bytes": 277620,
+        "coverage": 26,
+        "seconds": 0.611997853000048,
+        "feed_bytes": 9966060,
+        "steps": 466
+      },
+      "stream": {
+        "bytes": 276349,
+        "coverage": 44,
+        "seconds": 0.6006680180000785,
+        "feed_bytes": 8658088,
+        "steps": 790
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 276349,
+          "coverage": 30,
+          "seconds": 0.6191928069999904,
+          "feed_bytes": 11499300,
+          "steps": 536
+        },
+        {
+          "bytes": 277620,
+          "coverage": 26,
+          "seconds": 0.6092296950000673,
+          "feed_bytes": 9966060,
+          "steps": 466
+        },
+        {
+          "bytes": 277620,
+          "coverage": 25,
+          "seconds": 0.611997853000048,
+          "feed_bytes": 9582750,
+          "steps": 454
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 276349,
+          "coverage": 48,
+          "seconds": 0.6014916239998911,
+          "feed_bytes": 9470454,
+          "steps": 866
+        },
+        {
+          "bytes": 276349,
+          "coverage": 44,
+          "seconds": 0.6006680180000785,
+          "feed_bytes": 8658088,
+          "steps": 790
+        },
+        {
+          "bytes": 276349,
+          "coverage": 44,
+          "seconds": 0.600486280000041,
+          "feed_bytes": 8513960,
+          "steps": 778
+        }
+      ]
+    }
+  },
+  {
+    "name": "Coyote-160x106.yuv",
+    "budget_seconds": 0.1,
+    "medians": {
+      "late": {
+        "bytes": 224188,
+        "coverage": 4,
+        "seconds": 0.12222696799994992,
+        "feed_bytes": 2442240,
+        "steps": 100
+      },
+      "stream": {
+        "bytes": 224188,
+        "coverage": 4,
+        "seconds": 0.10055941199993867,
+        "feed_bytes": 1808384,
+        "steps": 146
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.12624803799985784,
+          "feed_bytes": 2442240,
+          "steps": 100
+        },
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.1214849680000043,
+          "feed_bytes": 2442240,
+          "steps": 100
+        },
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.12222696799994992,
+          "feed_bytes": 2442240,
+          "steps": 100
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.10056314700000257,
+          "feed_bytes": 1808384,
+          "steps": 146
+        },
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.10055941199993867,
+          "feed_bytes": 1759232,
+          "steps": 143
+        },
+        {
+          "bytes": 224188,
+          "coverage": 4,
+          "seconds": 0.10024407900004917,
+          "feed_bytes": 1824768,
+          "steps": 147
+        }
+      ]
+    }
+  },
+  {
+    "name": "Coyote-160x106.yuv",
+    "budget_seconds": 0.3,
+    "medians": {
+      "late": {
+        "bytes": 213540,
+        "coverage": 10,
+        "seconds": 0.31089432099997794,
+        "feed_bytes": 6105600,
+        "steps": 266
+      },
+      "stream": {
+        "bytes": 213540,
+        "coverage": 16,
+        "seconds": 0.3007956629999171,
+        "feed_bytes": 4917248,
+        "steps": 405
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 213540,
+          "coverage": 10,
+          "seconds": 0.31464143499988495,
+          "feed_bytes": 6105600,
+          "steps": 266
+        },
+        {
+          "bytes": 213540,
+          "coverage": 10,
+          "seconds": 0.31089432099997794,
+          "feed_bytes": 6105600,
+          "steps": 266
+        },
+        {
+          "bytes": 213540,
+          "coverage": 10,
+          "seconds": 0.3090210859998024,
+          "feed_bytes": 6105600,
+          "steps": 266
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 213540,
+          "coverage": 16,
+          "seconds": 0.3004364250000435,
+          "feed_bytes": 4917248,
+          "steps": 405
+        },
+        {
+          "bytes": 213540,
+          "coverage": 14,
+          "seconds": 0.3007956629999171,
+          "feed_bytes": 4657664,
+          "steps": 380
+        },
+        {
+          "bytes": 213540,
+          "coverage": 16,
+          "seconds": 0.30082205700000486,
+          "feed_bytes": 5064704,
+          "steps": 414
+        }
+      ]
+    }
+  },
+  {
+    "name": "Coyote-160x106.yuv",
+    "budget_seconds": 0.6,
+    "medians": {
+      "late": {
+        "bytes": 213540,
+        "coverage": 20,
+        "seconds": 0.6061584460001086,
+        "feed_bytes": 12211200,
+        "steps": 500
+      },
+      "stream": {
+        "bytes": 204664,
+        "coverage": 32,
+        "seconds": 0.6007770400001391,
+        "feed_bytes": 10225152,
+        "steps": 838
+      }
+    },
+    "runs": {
+      "late": [
+        {
+          "bytes": 213540,
+          "coverage": 20,
+          "seconds": 0.6061584460001086,
+          "feed_bytes": 12211200,
+          "steps": 500
+        },
+        {
+          "bytes": 213540,
+          "coverage": 20,
+          "seconds": 0.60575869399986,
+          "feed_bytes": 12211200,
+          "steps": 500
+        },
+        {
+          "bytes": 213540,
+          "coverage": 18,
+          "seconds": 0.6167478429999846,
+          "feed_bytes": 10990080,
+          "steps": 466
+        }
+      ],
+      "stream": [
+        {
+          "bytes": 204664,
+          "coverage": 32,
+          "seconds": 0.6098825260000922,
+          "feed_bytes": 10225152,
+          "steps": 838
+        },
+        {
+          "bytes": 204664,
+          "coverage": 32,
+          "seconds": 0.6000965319999523,
+          "feed_bytes": 10208768,
+          "steps": 837
+        },
+        {
+          "bytes": 204664,
+          "coverage": 33,
+          "seconds": 0.6007770400001391,
+          "feed_bytes": 10543360,
+          "steps": 862
+        }
+      ]
+    }
+  }
+]

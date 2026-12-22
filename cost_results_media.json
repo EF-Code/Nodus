@@ -1,0 +1,315 @@
+{
+  "repeats": 1,
+  "python": "3.12.16",
+  "rows": [
+    {
+      "name": "NLUS-Francis-v2.pdf",
+      "bytes": 734180,
+      "archive": 716480,
+      "runs": {
+        "late-2-weighted": {
+          "steps": 3520,
+          "transforms": 192,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 256,
+          "copy_bytes": 156625024,
+          "peak_visible": 1223633,
+          "copy_seconds": 0.0005399580022640293,
+          "codec_seconds": 1.1548946869997962,
+          "seconds": 1.2365606840000964,
+          "coverage": 64,
+          "budget": 45888,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            1.2365606840000964
+          ]
+        },
+        "late-2-unit": {
+          "steps": 1792,
+          "transforms": 96,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 147811344,
+          "peak_visible": 1338321,
+          "copy_seconds": 0.0009537160005947953,
+          "codec_seconds": 1.2522935170002256,
+          "seconds": 1.3192463279999629,
+          "coverage": 64,
+          "total": 64,
+          "budget": 640,
+          "history": [
+            [
+              640,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.3192463279999629
+          ]
+        },
+        "stream-2-weighted": {
+          "steps": 1792,
+          "transforms": 96,
+          "feed_bytes": 23493776,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 130751695,
+          "peak_visible": 1201385,
+          "copy_seconds": 0.0034663709998312697,
+          "codec_seconds": 0.6319490689988925,
+          "seconds": 0.7038039380001919,
+          "coverage": 64,
+          "budget": 15424,
+          "charge_unit": 1024,
+          "kind": 0,
+          "wall_samples": [
+            0.7038039380001919
+          ]
+        },
+        "stream-2-unit": {
+          "steps": 1792,
+          "transforms": 96,
+          "feed_bytes": 23493776,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 145488503,
+          "peak_visible": 1316553,
+          "copy_seconds": 0.0040308619998086215,
+          "codec_seconds": 0.6700968100014961,
+          "seconds": 0.7509712380001474,
+          "coverage": 64,
+          "total": 64,
+          "budget": 640,
+          "history": [
+            [
+              640,
+              64,
+              716480,
+              23493776
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.7509712380001474
+          ]
+        }
+      }
+    },
+    {
+      "name": "Shorebirds-16k.wav",
+      "bytes": 383310,
+      "archive": 276349,
+      "runs": {
+        "late-2-weighted": {
+          "steps": 2176,
+          "transforms": 192,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 256,
+          "copy_bytes": 81776128,
+          "peak_visible": 638876,
+          "copy_seconds": 0.0006402590001926001,
+          "codec_seconds": 1.458465215999695,
+          "seconds": 1.5189992130001428,
+          "coverage": 64,
+          "budget": 24000,
+          "charge_unit": 1024,
+          "kind": 1,
+          "wall_samples": [
+            1.5189992130001428
+          ]
+        },
+        "late-2-unit": {
+          "steps": 1120,
+          "transforms": 96,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 208,
+          "copy_bytes": 75800416,
+          "peak_visible": 688028,
+          "copy_seconds": 0.0009039010010383208,
+          "codec_seconds": 1.473017943000059,
+          "seconds": 1.5426297440001235,
+          "coverage": 64,
+          "total": 64,
+          "budget": 384,
+          "history": [
+            [
+              384,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.5426297440001235
+          ]
+        },
+        "stream-2-weighted": {
+          "steps": 1120,
+          "transforms": 96,
+          "feed_bytes": 12264672,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 208,
+          "copy_bytes": 55422251,
+          "peak_visible": 535558,
+          "copy_seconds": 0.003424928999720578,
+          "codec_seconds": 0.7830746080030622,
+          "seconds": 0.8350679860000128,
+          "coverage": 64,
+          "budget": 8128,
+          "charge_unit": 1024,
+          "kind": 1,
+          "wall_samples": [
+            0.8350679860000128
+          ]
+        },
+        "stream-2-unit": {
+          "steps": 1120,
+          "transforms": 96,
+          "feed_bytes": 12264672,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 208,
+          "copy_bytes": 61723001,
+          "peak_visible": 584900,
+          "copy_seconds": 0.004186532000630905,
+          "codec_seconds": 0.7781723900063753,
+          "seconds": 0.83238114400001,
+          "coverage": 64,
+          "total": 64,
+          "budget": 384,
+          "history": [
+            [
+              384,
+              64,
+              276349,
+              12264672
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            0.83238114400001
+          ]
+        }
+      }
+    },
+    {
+      "name": "Coyote-160x106.yuv",
+      "bytes": 610560,
+      "archive": 204245,
+      "runs": {
+        "late-2-weighted": {
+          "steps": 3136,
+          "transforms": 192,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 256,
+          "copy_bytes": 130252800,
+          "peak_visible": 1017600,
+          "copy_seconds": 0.0008382429994071572,
+          "codec_seconds": 2.269076013999893,
+          "seconds": 2.3723665550000987,
+          "coverage": 64,
+          "budget": 38208,
+          "charge_unit": 1024,
+          "kind": 2,
+          "wall_samples": [
+            2.3723665550000987
+          ]
+        },
+        "late-2-unit": {
+          "steps": 1600,
+          "transforms": 96,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 208,
+          "copy_bytes": 123297792,
+          "peak_visible": 1115904,
+          "copy_seconds": 0.001406962000828571,
+          "codec_seconds": 2.195039603000623,
+          "seconds": 2.2850764449999588,
+          "coverage": 64,
+          "total": 64,
+          "budget": 576,
+          "history": [
+            [
+              576,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.2850764449999588
+          ]
+        },
+        "stream-2-weighted": {
+          "steps": 1600,
+          "transforms": 96,
+          "feed_bytes": 19537920,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 208,
+          "copy_bytes": 54060503,
+          "peak_visible": 495974,
+          "copy_seconds": 0.004829948002452511,
+          "codec_seconds": 1.1859464819988261,
+          "seconds": 1.2793135619999703,
+          "coverage": 64,
+          "budget": 12864,
+          "charge_unit": 1024,
+          "kind": 2,
+          "wall_samples": [
+            1.2793135619999703
+          ]
+        },
+        "stream-2-unit": {
+          "steps": 1600,
+          "transforms": 96,
+          "feed_bytes": 19537920,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 208,
+          "copy_bytes": 57916861,
+          "peak_visible": 538965,
+          "copy_seconds": 0.003911112001333095,
+          "codec_seconds": 1.0818649219968393,
+          "seconds": 1.15258166600006,
+          "coverage": 64,
+          "total": 64,
+          "budget": 576,
+          "history": [
+            [
+              576,
+              64,
+              204245,
+              19537920
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            1.15258166600006
+          ]
+        }
+      }
+    }
+  ]
+}

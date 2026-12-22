@@ -1,0 +1,2606 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "zlib": "1.4",
+  "repeats": 3,
+  "rows": [
+    {
+      "name": "GPL-3.txt",
+      "source": "GNU GPL v3 text, Debian common-licenses",
+      "original": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "geometry": null,
+      "mode": "raw+raw+raw/deflate",
+      "deflate_bytes": 12132,
+      "direct": {
+        "seconds": 0.0541774030000397,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 832,
+          "transforms": 192,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.05476296499966793,
+          "seconds": 0.05923172899997553,
+          "coverage": 64,
+          "total": 64,
+          "budget": 832,
+          "history": [
+            [
+              832,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.05673043499996311,
+            0.06134665199999745,
+            0.05923172899997553
+          ]
+        },
+        "late-known-1": {
+          "steps": 544,
+          "transforms": 128,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 2249472,
+          "peak_visible": 23432,
+          "copy_seconds": 0.00016075800044745847,
+          "codec_seconds": 0.056062750999899436,
+          "seconds": 0.05993492699997205,
+          "coverage": 64,
+          "total": 64,
+          "budget": 288,
+          "history": [
+            [
+              288,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.06020602500007044,
+            0.05944392800006426,
+            0.05993492699997205
+          ]
+        },
+        "late-known-2": {
+          "steps": 448,
+          "transforms": 96,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 6373632,
+          "peak_visible": 58581,
+          "copy_seconds": 0.00031560899969917955,
+          "codec_seconds": 0.05593869200060908,
+          "seconds": 0.06005681999999979,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.06005681999999979,
+            0.059944352000002254,
+            0.06422339099992769
+          ]
+        },
+        "stream-known-0": {
+          "steps": 832,
+          "transforms": 192,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.05522805400028119,
+          "seconds": 0.05984454099996128,
+          "coverage": 64,
+          "total": 64,
+          "budget": 832,
+          "history": [
+            [
+              832,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.05984454099996128,
+            0.06002603399997497,
+            0.058522350999965056
+          ]
+        },
+        "stream-known-1": {
+          "steps": 544,
+          "transforms": 128,
+          "feed_bytes": 1499712,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 192,
+          "peak_visible": 2,
+          "copy_seconds": 0.0008305180003844725,
+          "codec_seconds": 0.04287092700030826,
+          "seconds": 0.047271098999999595,
+          "coverage": 64,
+          "total": 64,
+          "budget": 288,
+          "history": [
+            [
+              288,
+              64,
+              12132,
+              1499712
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.04596762799997123,
+            0.053361134000056154,
+            0.047271098999999595
+          ]
+        },
+        "stream-known-2": {
+          "steps": 448,
+          "transforms": 96,
+          "feed_bytes": 1124800,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 1500192,
+          "peak_visible": 11721,
+          "copy_seconds": 0.0012688160003335724,
+          "codec_seconds": 0.035183570000413056,
+          "seconds": 0.04087955099998908,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              12132,
+              1124800
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.043444500000077824,
+            0.04087955099998908,
+            0.03861395100000209
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 1108,
+          "transforms": 248,
+          "feed_bytes": 2249536,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 610,
+          "copy_bytes": 13825008,
+          "peak_visible": 58581,
+          "copy_seconds": 0.0004821219987434233,
+          "codec_seconds": 0.0591765069992789,
+          "seconds": 0.06666433500004132,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              35162,
+              0
+            ],
+            [
+              2,
+              0,
+              35162,
+              0
+            ],
+            [
+              4,
+              0,
+              35162,
+              0
+            ],
+            [
+              8,
+              0,
+              35162,
+              0
+            ],
+            [
+              16,
+              0,
+              35162,
+              0
+            ],
+            [
+              32,
+              0,
+              35162,
+              0
+            ],
+            [
+              64,
+              0,
+              35162,
+              0
+            ],
+            [
+              128,
+              0,
+              35162,
+              0
+            ],
+            [
+              256,
+              64,
+              12132,
+              2249536
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.06905740499996682,
+            0.06666433500004132,
+            0.06302785200000471
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 1108,
+          "transforms": 248,
+          "feed_bytes": 2858832,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 610,
+          "copy_bytes": 736484,
+          "peak_visible": 20301,
+          "copy_seconds": 0.00919311700124581,
+          "codec_seconds": 0.07115314399857198,
+          "seconds": 0.08709388900001613,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              35162,
+              0
+            ],
+            [
+              2,
+              0,
+              35162,
+              0
+            ],
+            [
+              4,
+              0,
+              35162,
+              0
+            ],
+            [
+              8,
+              0,
+              35162,
+              46864
+            ],
+            [
+              16,
+              0,
+              35162,
+              93728
+            ],
+            [
+              32,
+              0,
+              35162,
+              328048
+            ],
+            [
+              64,
+              0,
+              35162,
+              609232
+            ],
+            [
+              128,
+              0,
+              35162,
+              1734032
+            ],
+            [
+              256,
+              64,
+              12132,
+              2858832
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.08226159699995605,
+            0.08709388900001613,
+            0.09564474800004064
+          ]
+        }
+      },
+      "previous_nd02": 12130,
+      "best_standard": 10706
+    },
+    {
+      "name": "NLUS-Francis-v2.pdf",
+      "source": "https://doi.org/10.5281/zenodo.25516620",
+      "original": 734180,
+      "sha256": "c66b2f053a4c56430752a1e91889010e4f934fc3ed2c9c4b42309e0a33703134",
+      "geometry": null,
+      "mode": "raw+raw+raw/deflate",
+      "deflate_bytes": 716480,
+      "direct": {
+        "seconds": 1.463161097000011,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 3520,
+          "transforms": 192,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 1.135726964999776,
+          "seconds": 1.2008115439999756,
+          "coverage": 64,
+          "total": 64,
+          "budget": 3520,
+          "history": [
+            [
+              3520,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.1857667919999813,
+            1.2008115439999756,
+            1.2177951570000687
+          ]
+        },
+        "late-known-1": {
+          "steps": 2336,
+          "transforms": 128,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 46987488,
+          "peak_visible": 489453,
+          "copy_seconds": 0.0005461790003664646,
+          "codec_seconds": 1.170028325999283,
+          "seconds": 1.2294918620000317,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1184,
+          "history": [
+            [
+              1184,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.237740011000028,
+            1.2110696229999576,
+            1.2294918620000317
+          ]
+        },
+        "late-known-2": {
+          "steps": 1792,
+          "transforms": 96,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 147811344,
+          "peak_visible": 1338321,
+          "copy_seconds": 0.0006578559998615674,
+          "codec_seconds": 1.1399814849994527,
+          "seconds": 1.196538865999969,
+          "coverage": 64,
+          "total": 64,
+          "budget": 640,
+          "history": [
+            [
+              640,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.1897262810000484,
+            1.196538865999969,
+            1.2598302249999733
+          ]
+        },
+        "stream-known-0": {
+          "steps": 3520,
+          "transforms": 192,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 1.252118637000649,
+          "seconds": 1.330684711999993,
+          "coverage": 64,
+          "total": 64,
+          "budget": 3520,
+          "history": [
+            [
+              3520,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.3336698019999176,
+            1.330684711999993,
+            1.213670317999913
+          ]
+        },
+        "stream-known-1": {
+          "steps": 2336,
+          "transforms": 128,
+          "feed_bytes": 31325024,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 45889218,
+          "peak_visible": 478329,
+          "copy_seconds": 0.0015325130009387067,
+          "codec_seconds": 0.7902089209975429,
+          "seconds": 0.8500259099999994,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1184,
+          "history": [
+            [
+              1184,
+              64,
+              716480,
+              31325024
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.8500259099999994,
+            0.8728760589999638,
+            0.825702063000108
+          ]
+        },
+        "stream-known-2": {
+          "steps": 1792,
+          "transforms": 96,
+          "feed_bytes": 23493776,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 145488503,
+          "peak_visible": 1316553,
+          "copy_seconds": 0.0034637969987443284,
+          "codec_seconds": 0.6015468040008045,
+          "seconds": 0.6546658869999646,
+          "coverage": 64,
+          "total": 64,
+          "budget": 640,
+          "history": [
+            [
+              640,
+              64,
+              716480,
+              23493776
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.6531685859999925,
+            0.6546658869999646,
+            0.6889886850000266
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 4684,
+          "transforms": 336,
+          "feed_bytes": 46987520,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 690,
+          "copy_bytes": 428481112,
+          "peak_visible": 1436625,
+          "copy_seconds": 0.0013212660007866361,
+          "codec_seconds": 1.1775816900001246,
+          "seconds": 1.2598778779999975,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1,
+              0,
+              734193,
+              0
+            ],
+            [
+              2,
+              0,
+              734193,
+              0
+            ],
+            [
+              4,
+              0,
+              734193,
+              0
+            ],
+            [
+              8,
+              0,
+              734193,
+              0
+            ],
+            [
+              16,
+              0,
+              734193,
+              0
+            ],
+            [
+              32,
+              0,
+              734193,
+              0
+            ],
+            [
+              64,
+              0,
+              734193,
+              0
+            ],
+            [
+              128,
+              0,
+              734193,
+              0
+            ],
+            [
+              256,
+              0,
+              734193,
+              0
+            ],
+            [
+              512,
+              0,
+              734193,
+              0
+            ],
+            [
+              1024,
+              64,
+              716480,
+              46987520
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.4339038570000184,
+            1.2598778779999975,
+            1.2353343999999424
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 4684,
+          "transforms": 336,
+          "feed_bytes": 58893832,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 690,
+          "copy_bytes": 420182407,
+          "peak_visible": 1415198,
+          "copy_seconds": 0.024433488999193287,
+          "codec_seconds": 1.5400112060013953,
+          "seconds": 1.6737345909999704,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1,
+              0,
+              734193,
+              0
+            ],
+            [
+              2,
+              0,
+              734193,
+              0
+            ],
+            [
+              4,
+              0,
+              734193,
+              0
+            ],
+            [
+              8,
+              0,
+              734193,
+              196608
+            ],
+            [
+              16,
+              0,
+              734193,
+              786432
+            ],
+            [
+              32,
+              0,
+              734193,
+              1892272
+            ],
+            [
+              64,
+              0,
+              734193,
+              4038416
+            ],
+            [
+              128,
+              0,
+              734193,
+              8425192
+            ],
+            [
+              256,
+              0,
+              734193,
+              15035480
+            ],
+            [
+              512,
+              0,
+              734193,
+              35400056
+            ],
+            [
+              1024,
+              64,
+              716480,
+              58893832
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            1.6737345909999704,
+            1.6371787460000178,
+            1.678909740999984
+          ]
+        }
+      },
+      "previous_nd02": 716478,
+      "best_standard": 716478
+    },
+    {
+      "name": "Shorebirds.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shorebirds.ogg",
+      "original": 89152,
+      "sha256": "04a3313fd7b769e22e62fbbf7a6de8c1518b7d11e061d2d1d761d0f5185c6b93",
+      "geometry": null,
+      "mode": "raw+raw+raw/deflate",
+      "deflate_bytes": 86692,
+      "direct": {
+        "seconds": 0.14099482599999646,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 5705728,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.14848102500047844,
+          "seconds": 0.15918520899992927,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1024,
+              64,
+              86692,
+              5705728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.15038827399996535,
+            0.15918520899992927,
+            0.16240356299999803
+          ]
+        },
+        "late-known-1": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 5705728,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 5705664,
+          "peak_visible": 59434,
+          "copy_seconds": 0.00028073000021322514,
+          "codec_seconds": 0.15874437400032093,
+          "seconds": 0.1698999290000529,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              86692,
+              5705728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.17043315099999745,
+            0.16206357700002627,
+            0.1698999290000529
+          ]
+        },
+        "late-known-2": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 5705728,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 16166176,
+          "peak_visible": 148586,
+          "copy_seconds": 0.0004001239998387973,
+          "codec_seconds": 0.14582105499960107,
+          "seconds": 0.15614036400006626,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              86692,
+              5705728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.15614036400006626,
+            0.17282009999996717,
+            0.14964759999998023
+          ]
+        },
+        "stream-known-0": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 5705728,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.1421822069994505,
+          "seconds": 0.1523821409999755,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1024,
+              64,
+              86692,
+              5705728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.14889456699995662,
+            0.1523821409999755,
+            0.16204186899994966
+          ]
+        },
+        "stream-known-1": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 3803840,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 4772814,
+          "peak_visible": 50094,
+          "copy_seconds": 0.0009498640002902903,
+          "codec_seconds": 0.09702337900068869,
+          "seconds": 0.10700717300005635,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              86692,
+              3803840
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.10735359000000244,
+            0.10700717300005635,
+            0.09963351799990505
+          ]
+        },
+        "stream-known-2": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 2852896,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 14145001,
+          "peak_visible": 129906,
+          "copy_seconds": 0.0019383989995276352,
+          "codec_seconds": 0.07587465200117549,
+          "seconds": 0.08523987000000943,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              86692,
+              2852896
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.08045982100009041,
+            0.08523987000000943,
+            0.0943325549999372
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 1204,
+          "transforms": 248,
+          "feed_bytes": 5705728,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 542,
+          "copy_bytes": 33568376,
+          "peak_visible": 164970,
+          "copy_seconds": 0.0005712109993964987,
+          "codec_seconds": 0.14049865500010128,
+          "seconds": 0.151804754000068,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              89165,
+              0
+            ],
+            [
+              2,
+              0,
+              89165,
+              0
+            ],
+            [
+              4,
+              0,
+              89165,
+              0
+            ],
+            [
+              8,
+              0,
+              89165,
+              0
+            ],
+            [
+              16,
+              0,
+              89165,
+              0
+            ],
+            [
+              32,
+              0,
+              89165,
+              0
+            ],
+            [
+              64,
+              0,
+              89165,
+              0
+            ],
+            [
+              128,
+              0,
+              89165,
+              0
+            ],
+            [
+              256,
+              64,
+              86692,
+              5705728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.151804754000068,
+            0.15326508400005423,
+            0.15078563199995187
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 1204,
+          "transforms": 248,
+          "feed_bytes": 5664600,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 542,
+          "copy_bytes": 27911114,
+          "peak_visible": 146518,
+          "copy_seconds": 0.006389728001295225,
+          "codec_seconds": 0.15130126599967753,
+          "seconds": 0.17036544899997352,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              89165,
+              0
+            ],
+            [
+              2,
+              0,
+              89165,
+              0
+            ],
+            [
+              4,
+              0,
+              89165,
+              0
+            ],
+            [
+              8,
+              0,
+              89165,
+              118868
+            ],
+            [
+              16,
+              0,
+              89165,
+              291068
+            ],
+            [
+              32,
+              0,
+              89165,
+              672080
+            ],
+            [
+              64,
+              0,
+              89165,
+              1385288
+            ],
+            [
+              128,
+              0,
+              89165,
+              2811704
+            ],
+            [
+              256,
+              64,
+              86692,
+              5664600
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.16860235700005433,
+            0.1822092209999937,
+            0.17036544899997352
+          ]
+        }
+      },
+      "previous_nd02": 86690,
+      "best_standard": 86690
+    },
+    {
+      "name": "Shorebirds-16k.wav",
+      "source": "Decoded Shorebirds.ogg, FFmpeg mono PCM16 16 kHz",
+      "original": 383310,
+      "sha256": "8bbfa23442030f005f49f86729890c96a071548b0b4079d3392063f4a07d6900",
+      "geometry": null,
+      "mode": "word-delta-shuffle+word-shuffle+word-delta-shuffle/deflate",
+      "deflate_bytes": 276349,
+      "direct": {
+        "seconds": 1.5364915050000718,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 2176,
+          "transforms": 192,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 1.4668284650003898,
+          "seconds": 1.5261701649999395,
+          "coverage": 64,
+          "total": 64,
+          "budget": 2176,
+          "history": [
+            [
+              2176,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.5388224129999344,
+            1.4692459059999692,
+            1.5261701649999395
+          ]
+        },
+        "late-known-1": {
+          "steps": 1440,
+          "transforms": 128,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 96,
+          "copy_bytes": 24534336,
+          "peak_visible": 255566,
+          "copy_seconds": 0.000512830000275244,
+          "codec_seconds": 1.4591077410000253,
+          "seconds": 1.5164353959999062,
+          "coverage": 64,
+          "total": 64,
+          "budget": 736,
+          "history": [
+            [
+              736,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.497404381000024,
+            1.5166144559999566,
+            1.5164353959999062
+          ]
+        },
+        "late-known-2": {
+          "steps": 1120,
+          "transforms": 96,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 208,
+          "copy_bytes": 75800416,
+          "peak_visible": 688028,
+          "copy_seconds": 0.0009682469993776976,
+          "codec_seconds": 1.6208783040004846,
+          "seconds": 1.6848575980000078,
+          "coverage": 64,
+          "total": 64,
+          "budget": 384,
+          "history": [
+            [
+              384,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            2.0063034150000476,
+            1.6848575980000078,
+            1.6748230970000577
+          ]
+        },
+        "stream-known-0": {
+          "steps": 2176,
+          "transforms": 192,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 1.4136439749968304,
+          "seconds": 1.4780853010000783,
+          "coverage": 64,
+          "total": 64,
+          "budget": 2176,
+          "history": [
+            [
+              2176,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.488363118000052,
+            1.4780853010000783,
+            1.4379222119999895
+          ]
+        },
+        "stream-known-1": {
+          "steps": 1440,
+          "transforms": 128,
+          "feed_bytes": 16353728,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 96,
+          "copy_bytes": 18032778,
+          "peak_visible": 203907,
+          "copy_seconds": 0.0015997979999156087,
+          "codec_seconds": 0.9700053690000914,
+          "seconds": 1.0179605239999319,
+          "coverage": 64,
+          "total": 64,
+          "budget": 736,
+          "history": [
+            [
+              736,
+              64,
+              276349,
+              16353728
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.0292218200000889,
+            1.0179605239999319,
+            0.9790946539999368
+          ]
+        },
+        "stream-known-2": {
+          "steps": 1120,
+          "transforms": 96,
+          "feed_bytes": 12264672,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 208,
+          "copy_bytes": 61723001,
+          "peak_visible": 584900,
+          "copy_seconds": 0.002724516001194388,
+          "codec_seconds": 0.7200296490025266,
+          "seconds": 0.7631834920000529,
+          "coverage": 64,
+          "total": 64,
+          "budget": 384,
+          "history": [
+            [
+              384,
+              64,
+              276349,
+              12264672
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            0.7631834920000529,
+            0.7606315169999789,
+            0.7701272420000578
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 2524,
+          "transforms": 268,
+          "feed_bytes": 24531840,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 558,
+          "copy_bytes": 159252996,
+          "peak_visible": 720796,
+          "copy_seconds": 0.001041011999973307,
+          "codec_seconds": 1.4964977069990937,
+          "seconds": 1.5583634829999937,
+          "coverage": 64,
+          "total": 64,
+          "budget": 512,
+          "history": [
+            [
+              1,
+              0,
+              383323,
+              0
+            ],
+            [
+              2,
+              0,
+              383323,
+              0
+            ],
+            [
+              4,
+              0,
+              383323,
+              0
+            ],
+            [
+              8,
+              0,
+              383323,
+              0
+            ],
+            [
+              16,
+              0,
+              383323,
+              0
+            ],
+            [
+              32,
+              0,
+              383323,
+              0
+            ],
+            [
+              64,
+              0,
+              383323,
+              0
+            ],
+            [
+              128,
+              0,
+              383323,
+              0
+            ],
+            [
+              256,
+              0,
+              383323,
+              0
+            ],
+            [
+              512,
+              64,
+              276349,
+              24531840
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.563322509000045,
+            1.5583634829999937,
+            1.547745199000019
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 2524,
+          "transforms": 268,
+          "feed_bytes": 26733206,
+          "encodes": 64,
+          "verified": 6,
+          "copies": 558,
+          "copy_bytes": 127372546,
+          "peak_visible": 601854,
+          "copy_seconds": 0.010280496000859785,
+          "codec_seconds": 1.4821840110006406,
+          "seconds": 1.5780449559999852,
+          "coverage": 64,
+          "total": 64,
+          "budget": 512,
+          "history": [
+            [
+              1,
+              0,
+              383323,
+              78
+            ],
+            [
+              2,
+              0,
+              383323,
+              234
+            ],
+            [
+              4,
+              0,
+              383323,
+              390
+            ],
+            [
+              8,
+              0,
+              383323,
+              197310
+            ],
+            [
+              16,
+              0,
+              383323,
+              708598
+            ],
+            [
+              32,
+              0,
+              383323,
+              1403182
+            ],
+            [
+              64,
+              0,
+              383323,
+              3225190
+            ],
+            [
+              128,
+              0,
+              383323,
+              6762710
+            ],
+            [
+              256,
+              0,
+              383323,
+              14468534
+            ],
+            [
+              512,
+              64,
+              276349,
+              26733206
+            ]
+          ],
+          "kind": 1,
+          "wall_samples": [
+            1.625249235999945,
+            1.5780449559999852,
+            1.5577911940000604
+          ]
+        }
+      },
+      "previous_nd02": 312809,
+      "best_standard": 281522,
+      "structured_portfolio": {
+        "bytes": 267273,
+        "mode": "word-delta-shuffle+word-delta-shuffle+word-delta-shuffle/bzip2",
+        "seconds": 5.811808719999931,
+        "coverage": 384,
+        "uniform": 267273,
+        "greedy": 267854
+      }
+    },
+    {
+      "name": "Coyote-160x106.yuv",
+      "source": "Derived from Coyote Timelapse, FFmpeg 160x106 yuv420p 8 fps first 3 seconds",
+      "original": 610560,
+      "sha256": "ed89a4eb99585ccaab4bf22494068f34d7109fbc715205ef4b2b460d298c28ca",
+      "geometry": [
+        160,
+        106
+      ],
+      "mode": "spatiotemporal+spatiotemporal+horizontal/deflate",
+      "deflate_bytes": 204245,
+      "direct": {
+        "seconds": 2.105066459999989,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 3136,
+          "transforms": 192,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 2.0278738639999574,
+          "seconds": 2.1311802969999007,
+          "coverage": 64,
+          "total": 64,
+          "budget": 3136,
+          "history": [
+            [
+              3136,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.1311802969999007,
+            2.163992458000166,
+            2.0792998579997857
+          ]
+        },
+        "late-known-1": {
+          "steps": 2080,
+          "transforms": 128,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 96,
+          "copy_bytes": 39075840,
+          "peak_visible": 407040,
+          "copy_seconds": 0.0005122299990034662,
+          "codec_seconds": 1.944818578000195,
+          "seconds": 2.023079112000005,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1056,
+          "history": [
+            [
+              1056,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.023079112000005,
+            1.9807741770000575,
+            2.1212997539998923
+          ]
+        },
+        "late-known-2": {
+          "steps": 1600,
+          "transforms": 96,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 208,
+          "copy_bytes": 123297792,
+          "peak_visible": 1115904,
+          "copy_seconds": 0.0008211440019749716,
+          "codec_seconds": 1.938347660999625,
+          "seconds": 2.00906665399998,
+          "coverage": 64,
+          "total": 64,
+          "budget": 576,
+          "history": [
+            [
+              576,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.00906665399998,
+            1.975501862000101,
+            2.113893378000057
+          ]
+        },
+        "stream-known-0": {
+          "steps": 3136,
+          "transforms": 192,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 2.123175583002194,
+          "seconds": 2.2190031029999773,
+          "coverage": 64,
+          "total": 64,
+          "budget": 3136,
+          "history": [
+            [
+              3136,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.1820767459998933,
+            2.2190031029999773,
+            2.308754246000035
+          ]
+        },
+        "stream-known-1": {
+          "steps": 2080,
+          "transforms": 128,
+          "feed_bytes": 26050560,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 96,
+          "copy_bytes": 12927666,
+          "peak_visible": 146227,
+          "copy_seconds": 0.002718048000588169,
+          "codec_seconds": 1.53226509100341,
+          "seconds": 1.6166913989998193,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1056,
+          "history": [
+            [
+              1056,
+              64,
+              204245,
+              26050560
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            1.7008925259999614,
+            1.6166913989998193,
+            1.5717983780000395
+          ]
+        },
+        "stream-known-2": {
+          "steps": 1600,
+          "transforms": 96,
+          "feed_bytes": 19537920,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 208,
+          "copy_bytes": 57916861,
+          "peak_visible": 538965,
+          "copy_seconds": 0.005617623000034655,
+          "codec_seconds": 1.2198146940022525,
+          "seconds": 1.3012986219998766,
+          "coverage": 64,
+          "total": 64,
+          "budget": 576,
+          "history": [
+            [
+              576,
+              64,
+              204245,
+              19537920
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            1.3012986219998766,
+            1.3469280140000137,
+            1.2604746819999946
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 4460,
+          "transforms": 336,
+          "feed_bytes": 39075840,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 698,
+          "copy_bytes": 318856192,
+          "peak_visible": 1099520,
+          "copy_seconds": 0.0015161230005560355,
+          "codec_seconds": 1.9965088199999173,
+          "seconds": 2.089994684999965,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1,
+              0,
+              610573,
+              0
+            ],
+            [
+              2,
+              0,
+              610573,
+              0
+            ],
+            [
+              4,
+              0,
+              610573,
+              0
+            ],
+            [
+              8,
+              0,
+              610573,
+              0
+            ],
+            [
+              16,
+              0,
+              610573,
+              0
+            ],
+            [
+              32,
+              0,
+              610573,
+              0
+            ],
+            [
+              64,
+              0,
+              610573,
+              0
+            ],
+            [
+              128,
+              0,
+              610573,
+              0
+            ],
+            [
+              256,
+              0,
+              610573,
+              0
+            ],
+            [
+              512,
+              0,
+              610573,
+              0
+            ],
+            [
+              1024,
+              64,
+              204245,
+              39075840
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.089994684999965,
+            2.0245859239998936,
+            2.188067065000041
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 4460,
+          "transforms": 336,
+          "feed_bytes": 52804608,
+          "encodes": 64,
+          "verified": 8,
+          "copies": 698,
+          "copy_bytes": 133914154,
+          "peak_visible": 518638,
+          "copy_seconds": 0.012653478000402174,
+          "codec_seconds": 2.8460493030036105,
+          "seconds": 2.9608997180000642,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1,
+              0,
+              610573,
+              0
+            ],
+            [
+              2,
+              0,
+              610573,
+              0
+            ],
+            [
+              4,
+              0,
+              610573,
+              0
+            ],
+            [
+              8,
+              0,
+              610573,
+              196608
+            ],
+            [
+              16,
+              0,
+              610573,
+              786432
+            ],
+            [
+              32,
+              0,
+              610573,
+              1600512
+            ],
+            [
+              64,
+              0,
+              610573,
+              3725312
+            ],
+            [
+              128,
+              0,
+              610573,
+              7795712
+            ],
+            [
+              256,
+              0,
+              610573,
+              13728768
+            ],
+            [
+              512,
+              0,
+              610573,
+              33266688
+            ],
+            [
+              1024,
+              64,
+              204245,
+              52804608
+            ]
+          ],
+          "kind": 2,
+          "wall_samples": [
+            2.9608997180000642,
+            2.8911737169999014,
+            2.96639573199991
+          ]
+        }
+      },
+      "previous_nd02": 202727,
+      "best_standard": 202940,
+      "structured_portfolio": {
+        "bytes": 190519,
+        "mode": "temporal+temporal+temporal/bzip2",
+        "seconds": 6.5120287740001,
+        "coverage": 384,
+        "uniform": 190519,
+        "greedy": 190519
+      }
+    },
+    {
+      "name": "Coyote_Timelapse.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coyote_Timelapse.webm",
+      "original": 3567039,
+      "sha256": "cb4b3bebbc233426e8459b7f3900f09af855dc20c0329af4dccb3778ac4457d8",
+      "geometry": null,
+      "mode": "raw+raw+raw/deflate",
+      "deflate_bytes": 3566543,
+      "direct": {
+        "seconds": 5.289167063999912,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 14656,
+          "transforms": 192,
+          "feed_bytes": 228290496,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 5.114735805000009,
+          "seconds": 5.40221749300008,
+          "coverage": 64,
+          "total": 64,
+          "budget": 14656,
+          "history": [
+            [
+              14656,
+              64,
+              3566543,
+              228290496
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            5.111984170999904,
+            5.40221749300008,
+            5.497549442000036
+          ]
+        },
+        "late-known-1": {
+          "steps": 9760,
+          "transforms": 128,
+          "feed_bytes": 228290496,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 228290496,
+          "peak_visible": 2378026,
+          "copy_seconds": 0.0007556209975518868,
+          "codec_seconds": 5.525348087000111,
+          "seconds": 5.826085727999953,
+          "coverage": 64,
+          "total": 64,
+          "budget": 4896,
+          "history": [
+            [
+              4896,
+              64,
+              3566543,
+              228290496
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            5.990624573999867,
+            5.3510411419999855,
+            5.826085727999953
+          ]
+        },
+        "late-known-2": {
+          "steps": 7360,
+          "transforms": 96,
+          "feed_bytes": 228290496,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 722320544,
+          "peak_visible": 6534889,
+          "copy_seconds": 0.0014301260016509332,
+          "codec_seconds": 5.410547270000279,
+          "seconds": 5.678881247999925,
+          "coverage": 64,
+          "total": 64,
+          "budget": 2496,
+          "history": [
+            [
+              2496,
+              64,
+              3566543,
+              228290496
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            5.807889892000048,
+            5.678881247999925,
+            5.483214483999973
+          ]
+        },
+        "stream-known-0": {
+          "steps": 14656,
+          "transforms": 192,
+          "feed_bytes": 228290496,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 5.347107494993679,
+          "seconds": 5.803641431000187,
+          "coverage": 64,
+          "total": 64,
+          "budget": 14656,
+          "history": [
+            [
+              14656,
+              64,
+              3566543,
+              228290496
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            5.875886210999852,
+            5.803641431000187,
+            5.537835227999949
+          ]
+        },
+        "stream-known-1": {
+          "steps": 9760,
+          "transforms": 128,
+          "feed_bytes": 152193664,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 96,
+          "copy_bytes": 226808772,
+          "peak_visible": 2363333,
+          "copy_seconds": 0.004390612000634064,
+          "codec_seconds": 3.528909758992313,
+          "seconds": 3.810531944999866,
+          "coverage": 64,
+          "total": 64,
+          "budget": 4896,
+          "history": [
+            [
+              4896,
+              64,
+              3566543,
+              152193664
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            3.945986515999948,
+            3.810531944999866,
+            3.6377827240000897
+          ]
+        },
+        "stream-known-2": {
+          "steps": 7360,
+          "transforms": 96,
+          "feed_bytes": 114145248,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 208,
+          "copy_bytes": 719198832,
+          "peak_visible": 6506323,
+          "copy_seconds": 0.007820997999942847,
+          "codec_seconds": 2.591156103991352,
+          "seconds": 2.8607921010000155,
+          "coverage": 64,
+          "total": 64,
+          "budget": 2496,
+          "history": [
+            [
+              2496,
+              64,
+              3566543,
+              114145248
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            2.829113409999991,
+            2.974309974999869,
+            2.8607921010000155
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 18996,
+          "transforms": 344,
+          "feed_bytes": 228290496,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 722,
+          "copy_bytes": 2146738780,
+          "peak_visible": 6944489,
+          "copy_seconds": 0.0016219090000504366,
+          "codec_seconds": 5.075796982000156,
+          "seconds": 5.416741330999912,
+          "coverage": 64,
+          "total": 64,
+          "budget": 4096,
+          "history": [
+            [
+              1,
+              0,
+              3567053,
+              0
+            ],
+            [
+              2,
+              0,
+              3567053,
+              0
+            ],
+            [
+              4,
+              0,
+              3567053,
+              0
+            ],
+            [
+              8,
+              0,
+              3567053,
+              0
+            ],
+            [
+              16,
+              0,
+              3567053,
+              0
+            ],
+            [
+              32,
+              0,
+              3567053,
+              0
+            ],
+            [
+              64,
+              0,
+              3567053,
+              0
+            ],
+            [
+              128,
+              0,
+              3567053,
+              0
+            ],
+            [
+              256,
+              0,
+              3567053,
+              0
+            ],
+            [
+              512,
+              0,
+              3567053,
+              0
+            ],
+            [
+              1024,
+              0,
+              3567053,
+              0
+            ],
+            [
+              2048,
+              0,
+              3567053,
+              0
+            ],
+            [
+              4096,
+              64,
+              3566543,
+              228290496
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            5.582721781999908,
+            5.358496708999837,
+            5.416741330999912
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 18996,
+          "transforms": 344,
+          "feed_bytes": 291336356,
+          "encodes": 64,
+          "verified": 1,
+          "copies": 722,
+          "copy_bytes": 2138372974,
+          "peak_visible": 6916841,
+          "copy_seconds": 0.019678985997870768,
+          "codec_seconds": 6.454295878000494,
+          "seconds": 6.888186083000164,
+          "coverage": 64,
+          "total": 64,
+          "budget": 4096,
+          "history": [
+            [
+              1,
+              0,
+              3567053,
+              0
+            ],
+            [
+              2,
+              0,
+              3567053,
+              0
+            ],
+            [
+              4,
+              0,
+              3567053,
+              0
+            ],
+            [
+              8,
+              0,
+              3567053,
+              196608
+            ],
+            [
+              16,
+              0,
+              3567053,
+              786432
+            ],
+            [
+              32,
+              0,
+              3567053,
+              2162688
+            ],
+            [
+              64,
+              0,
+              3567053,
+              5111808
+            ],
+            [
+              128,
+              0,
+              3567053,
+              10626216
+            ],
+            [
+              256,
+              0,
+              3567053,
+              22113784
+            ],
+            [
+              512,
+              0,
+              3567053,
+              42860620
+            ],
+            [
+              1024,
+              0,
+              3567053,
+              81807924
+            ],
+            [
+              2048,
+              0,
+              3567053,
+              177191108
+            ],
+            [
+              4096,
+              64,
+              3566543,
+              291336356
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            6.888186083000164,
+            7.278003978000015,
+            6.8193139160000555
+          ]
+        }
+      },
+      "previous_nd02": 3566541,
+      "best_standard": 3566540
+    },
+    {
+      "name": "mixed-control",
+      "source": "deterministic synthetic three-regime input",
+      "original": 98304,
+      "sha256": "a2d9f3e8a9215e76412ca67483fddafd0517e1fbcf277fb428ef491334c6230f",
+      "geometry": null,
+      "mode": "delta1+delta4+delta2/deflate",
+      "deflate_bytes": 23473,
+      "direct": {
+        "seconds": 0.5229620039999645,
+        "coverage": 64
+      },
+      "runs": {
+        "late-known-0": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.5180701740009681,
+          "seconds": 0.5334159740000359,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1024,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5462807889998658,
+            0.5334159740000359,
+            0.5049265400000422
+          ]
+        },
+        "late-known-1": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 96,
+          "copy_bytes": 6291456,
+          "peak_visible": 65536,
+          "copy_seconds": 0.0003419720007968863,
+          "codec_seconds": 0.525961692000692,
+          "seconds": 0.5409130719999666,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5409130719999666,
+            0.57134754599997,
+            0.5322154699999828
+          ]
+        },
+        "late-known-2": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 208,
+          "copy_bytes": 17825792,
+          "peak_visible": 163840,
+          "copy_seconds": 0.0004840700000841025,
+          "codec_seconds": 0.5165566030009359,
+          "seconds": 0.5343008840000039,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5343008840000039,
+            0.5204814200001238,
+            0.5472886350000863
+          ]
+        },
+        "stream-known-0": {
+          "steps": 1024,
+          "transforms": 192,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 0,
+          "copy_bytes": 0,
+          "peak_visible": 0,
+          "copy_seconds": 0.0,
+          "codec_seconds": 0.5271848500008218,
+          "seconds": 0.5446776310000132,
+          "coverage": 64,
+          "total": 64,
+          "budget": 1024,
+          "history": [
+            [
+              1024,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5446776310000132,
+            0.5586602519999815,
+            0.5349218979999932
+          ]
+        },
+        "stream-known-1": {
+          "steps": 672,
+          "transforms": 128,
+          "feed_bytes": 4194304,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 96,
+          "copy_bytes": 2388930,
+          "peak_visible": 39079,
+          "copy_seconds": 0.002627175998441089,
+          "codec_seconds": 0.32619807300125103,
+          "seconds": 0.34447455899999113,
+          "coverage": 64,
+          "total": 64,
+          "budget": 352,
+          "history": [
+            [
+              352,
+              64,
+              23473,
+              4194304
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.33446552100008375,
+            0.34447455899999113,
+            0.35457018400006746
+          ]
+        },
+        "stream-known-2": {
+          "steps": 544,
+          "transforms": 96,
+          "feed_bytes": 3145728,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 208,
+          "copy_bytes": 9370319,
+          "peak_visible": 110926,
+          "copy_seconds": 0.002819975000420527,
+          "codec_seconds": 0.25319786000227396,
+          "seconds": 0.26956492500016793,
+          "coverage": 64,
+          "total": 64,
+          "budget": 192,
+          "history": [
+            [
+              192,
+              64,
+              23473,
+              3145728
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.26937594600008197,
+            0.26956492500016793,
+            0.2822941889999129
+          ]
+        },
+        "late-doubling-2": {
+          "steps": 1204,
+          "transforms": 248,
+          "feed_bytes": 6291456,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 542,
+          "copy_bytes": 36765696,
+          "peak_visible": 180224,
+          "copy_seconds": 0.0006776720013021986,
+          "codec_seconds": 0.515215425000406,
+          "seconds": 0.5369274370000312,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              98317,
+              0
+            ],
+            [
+              2,
+              0,
+              98317,
+              0
+            ],
+            [
+              4,
+              0,
+              98317,
+              0
+            ],
+            [
+              8,
+              0,
+              98317,
+              0
+            ],
+            [
+              16,
+              0,
+              98317,
+              0
+            ],
+            [
+              32,
+              0,
+              98317,
+              0
+            ],
+            [
+              64,
+              0,
+              98317,
+              0
+            ],
+            [
+              128,
+              0,
+              98317,
+              0
+            ],
+            [
+              256,
+              64,
+              23473,
+              6291456
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.5592661350001435,
+            0.5369274370000312,
+            0.5131733209998401
+          ]
+        },
+        "stream-doubling-2": {
+          "steps": 1204,
+          "transforms": 248,
+          "feed_bytes": 6225920,
+          "encodes": 64,
+          "verified": 7,
+          "copies": 542,
+          "copy_bytes": 16222418,
+          "peak_visible": 128188,
+          "copy_seconds": 0.005076174001715117,
+          "codec_seconds": 0.48949022299939315,
+          "seconds": 0.5099668320001456,
+          "coverage": 64,
+          "total": 64,
+          "budget": 256,
+          "history": [
+            [
+              1,
+              0,
+              98317,
+              0
+            ],
+            [
+              2,
+              0,
+              98317,
+              0
+            ],
+            [
+              4,
+              0,
+              98317,
+              0
+            ],
+            [
+              8,
+              0,
+              98317,
+              131072
+            ],
+            [
+              16,
+              0,
+              98317,
+              327680
+            ],
+            [
+              32,
+              0,
+              98317,
+              720896
+            ],
+            [
+              64,
+              0,
+              98317,
+              1507328
+            ],
+            [
+              128,
+              0,
+              98317,
+              3080192
+            ],
+            [
+              256,
+              64,
+              23473,
+              6225920
+            ]
+          ],
+          "kind": 0,
+          "wall_samples": [
+            0.4909359180001047,
+            0.5099668320001456,
+            0.536945883999806
+          ]
+        }
+      },
+      "previous_nd02": null,
+      "best_standard": null
+    }
+  ]
+}

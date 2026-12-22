@@ -74,3 +74,12 @@ Nodus beats the best standard baseline on five intentionally structured syntheti
 python mixed.py compress input.bin output.nd --slots 2 --stage 16
 python mixed.py decompress output.nd restored.bin
 ```
+
+## ND03: live compressor checkpoints and structured media
+
+[Checkpoint and weighted-search experiments](NLUS-CHECKPOINTS.md) examine the practical difference between retaining a transformed prefix and retaining live codec computation. ND03 recognizes PCM16 WAV and accepts explicit YUV420 video geometry. It has backward-compatible decoding and independently checks every candidate hash across scheduling controls.
+
+```sh
+python structured.py compress input.wav output.nd --slots 2
+python structured.py decompress output.nd restored.wav
+```

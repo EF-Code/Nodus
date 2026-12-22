@@ -1,0 +1,56 @@
+[
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 0,
+    "stream": false,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31676,
+    "seconds": 1.2905718949998572
+  },
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 0,
+    "stream": true,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31136,
+    "seconds": 1.2788021359999675
+  },
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 1,
+    "stream": false,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31676,
+    "seconds": 1.3900979909999478
+  },
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 1,
+    "stream": true,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31360,
+    "seconds": 0.9391958690000592
+  },
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 2,
+    "stream": false,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31672,
+    "seconds": 1.4068722609999895
+  },
+  {
+    "name": "NLUS-Francis-v2.pdf",
+    "slots": 2,
+    "stream": true,
+    "archive_hash": "b995e8f7b45c171f69aad5a15b145392e33a35ba0911f3540edb15207438c1ab",
+    "archive": 716480,
+    "peak_rss_kib": 31568,
+    "seconds": 0.7427176440000949
+  }
+]

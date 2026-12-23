@@ -354,6 +354,26 @@ def benchmark():
                           selftest_candidate_checks=checks,rows=rows),indent=2))
 
 
+def webp_control():
+    from PIL import Image, features
+    if not features.check('webp'):
+        raise RuntimeError('Pillow lacks WebP support')
+    rows=[]
+    for name,raw,layout,png_size in fixtures():
+        mode={1:'L',3:'RGB',4:'RGBA'}[layout.channels]
+        image=Image.frombytes(mode,(layout.width,layout.height),raw)
+        output=io.BytesIO()
+        start=time.perf_counter()
+        image.save(output,'WEBP',lossless=True,quality=100,method=6,exact=True)
+        seconds=time.perf_counter()-start
+        with Image.open(io.BytesIO(output.getvalue())) as decoded:
+            if decoded.size!=image.size or decoded.convert(mode).tobytes()!=raw:
+                raise AssertionError((name,'WebP reconstruction mismatch'))
+        rows.append(dict(name=name,webp_lossless_bytes=len(output.getvalue()),seconds=seconds,
+                         raw_sha256=hashlib.sha256(raw).hexdigest()))
+    print(json.dumps(dict(libwebp=features.version('webp'),rows=rows),indent=2))
+
+
 def memory_check(name, method):
     import resource
     for fixture, raw, layout, _ in fixtures():
@@ -380,6 +400,7 @@ def main():
     p=parser.add_subparsers(dest='action',required=True)
     p.add_parser('benchmark')
     p.add_parser('selftest')
+    p.add_parser('webp-control')
     m=p.add_parser('memory')
     m.add_argument('name')
     m.add_argument('method',choices=('nd03','plain','green','both'))
@@ -396,6 +417,8 @@ def main():
         benchmark()
     elif args.action=='selftest':
         print(f'{selftest()} candidate comparisons passed')
+    elif args.action=='webp-control':
+        webp_control()
     elif args.action=='memory':
         memory_check(args.name,args.method)
     else:
